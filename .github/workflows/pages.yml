@@ -1,0 +1,40 @@
+name: Publish Rattil with verified Quran
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: rattil-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Prepare static site
+        run: |
+          mkdir -p public
+          cp index.html sw.js manifest.json icon.svg shamarly-page-map.json public/
+          touch public/.nojekyll
+      - name: Retrieve and verify exact reference PDF
+        run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o public/shamarli.pdf
+          echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  public/shamarli.pdf' | sha256sum --check
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
