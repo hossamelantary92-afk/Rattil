@@ -25,6 +25,21 @@ jobs:
         run: |
           curl --fail --location --retry 3 --connect-timeout 30 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o public/shamarli.pdf
           echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  public/shamarli.pdf' | sha256sum --check
+      - name: Prepare verified verse-end coordinates
+        run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 120 'https://raw.githubusercontent.com/Mr-DDDAlKilanny/Shamarly/master/shamerly.db' -o /tmp/shamerly.db
+          echo 'c051b3314bf056ea2524943364c9e7bf10e1547900e0edef5d7419ea9147a40a  /tmp/shamerly.db' | sha256sum --check
+          python3 - <<'PY'
+          import sqlite3,json
+          c=sqlite3.connect('/tmp/shamerly.db')
+          pages={}
+          for p,s,a,x,y in c.execute('SELECT page,sura,ayah,x,y FROM mushaf WHERE ayah>0 ORDER BY sura,ayah'):
+              pages.setdefault(p,[]).append([s,a,x,y])
+          assert set(pages)==set(range(2,523))
+          assert sum(map(len,pages.values()))==6236
+          with open('public/shamarly-ayah-coordinates.json','w') as f:
+              json.dump({'pages':pages},f,separators=(',',':'))
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
