@@ -40,6 +40,13 @@ jobs:
           with open('public/shamarly-ayah-coordinates.json','w') as f:
               json.dump({'pages':pages},f,separators=(',',':'))
           PY
+      - name: Bundle pinned PDF renderer for offline reading
+        run: |
+          mkdir -p public/pdfjs
+          curl --fail --location --retry 3 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/pdf.min.mjs' -o public/pdfjs/pdf.min.mjs
+          curl --fail --location --retry 3 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/pdf.worker.min.mjs' -o public/pdfjs/pdf.worker.min.mjs
+          test -s public/pdfjs/pdf.min.mjs
+          test -s public/pdfjs/pdf.worker.min.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
