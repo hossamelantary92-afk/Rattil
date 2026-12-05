@@ -25,6 +25,30 @@ jobs:
         run: |
           curl --fail --location --retry 3 --connect-timeout 30 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o public/shamarli.pdf
           echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  public/shamarli.pdf' | sha256sum --check
+      - name: Build verified individual Quran pages
+        run: |
+          python3 -m venv /tmp/rattil-render
+          /tmp/rattil-render/bin/pip install 'PyMuPDF==1.26.5' 'Pillow==11.3.0'
+          /tmp/rattil-render/bin/python - <<'PY'
+          import pymupdf, pathlib, json, hashlib
+          from PIL import Image
+          doc=pymupdf.open('public/shamarli.pdf')
+          assert len(doc)==523
+          out=pathlib.Path('public/mushaf-pages')
+          out.mkdir(exist_ok=True)
+          pages=[]
+          for i,p in enumerate(doc,1):
+              pix=p.get_pixmap(matrix=pymupdf.Matrix(2.5,2.5),colorspace=pymupdf.csRGB,alpha=False)
+              img=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
+              path=out/f'{i:03}.webp'
+              img.save(path,format='WEBP',lossless=True,method=4)
+              with Image.open(path) as restored:
+                  assert restored.size==img.size and restored.convert('RGB').tobytes()==img.tobytes()
+              pages.append({'page':i,'width':pix.width,'height':pix.height,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+          assert len(pages)==523
+          outline=[{'title':title,'page':page} for _,title,page in doc.get_toc() if 1<=page<=523]
+          (out/'manifest.json').write_text(json.dumps({'source':'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080','pages':pages,'outline':outline},ensure_ascii=False),encoding='utf-8')
+          PY
       - name: Prepare verified verse-end coordinates
         run: |
           curl --fail --location --retry 3 --connect-timeout 30 --max-time 120 'https://raw.githubusercontent.com/Mr-DDDAlKilanny/Shamarly/master/shamerly.db' -o /tmp/shamerly.db
