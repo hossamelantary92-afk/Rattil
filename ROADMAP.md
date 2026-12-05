@@ -8,3 +8,7 @@ Approved 2026-12-05. Quality, accuracy and daily usability take priority over ad
 - V6.4 Reliability: offline, cross-device PDF loading, memory/battery, end-to-end mobile and desktop testing.
 Deferred: Firebase sync, AI voice assessment, notifications.
 Verification gates: exact PDF hash; verse-end coordinates are not full verse boundaries. No general text masks/highlighting until geometry is visually checked. Syntax checks do not establish browser correctness. Preserve explicit self-confirmation before recording completion.
+
+## Final review status — 2026-12-05
+V6.4.8: all eight application sections received source-level review and fixes. GitHub Actions run 47535369093 succeeded (PDF hash, verse-end data generation, bundled PDF renderer, deployment). Eight isolated logic checks passed: overlapping memorized verses, overlapping reading pages, completed khatma, balanced review allocation, persistent pending review, partial review, mastery counters, and page-map total. Inline JavaScript and service worker parse successfully. These are not end-to-end browser tests.
+Release gate remaining: actual iPhone and desktop browser tests, offline cold start after preparation, audio playback and downloads, visual review of Shamarli page numbering and verse-end geometry. Full verse text highlighting remains experimental on page 9 only. Do not label V7.0 final until the remaining gates are resolved or explicitly deferred by the owner.
