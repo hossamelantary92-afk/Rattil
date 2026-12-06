@@ -366,7 +366,25 @@ const modeSelect=document.createElement('select');for(const [v,t] of [['auto','Ø
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/070.mp3',key:'70:4',from:484,to:485,at:33.040,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/071.mp3',key:'71:7',from:486,to:487,at:97.200,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/071.mp3',key:'71:28',from:487,to:488,at:315.000,pageOnly:true}),
- Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/075.mp3',key:'75:12',from:493,to:494,at:68.600,pageOnly:true})]);
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/075.mp3',key:'75:12',from:493,to:494,at:68.600,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3',key:'34:33',from:361,to:362,at:686.000,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3',key:'34:43',from:362,to:363,at:929.480,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3',key:'36:67',from:372,to:373,at:788.560,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/038.mp3',key:'38:79',from:384,to:385,at:964.320,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:67',from:398,to:399,at:1348.360,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/041.mp3',key:'41:16',from:401,to:402,at:320.880,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/043.mp3',key:'43:55',from:414,to:415,at:761.080,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/047.mp3',key:'47:18',from:428,to:429,at:372.200,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/049.mp3',key:'49:11',from:435,to:436,at:259.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/052.mp3',key:'52:37',from:443,to:444,at:340.880,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/053.mp3',key:'53:56',from:446,to:447,at:426.280,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/057.mp3',key:'57:12',from:456,to:457,at:226.400,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/057.mp3',key:'57:19',from:457,to:458,at:427.920,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/058.mp3',key:'58:9',from:460,to:461,at:318.920,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/059.mp3',key:'59:19',from:464,to:465,at:526.120,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/061.mp3',key:'61:10',from:468,to:469,at:154.080,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/072.mp3',key:'72:13',from:488,to:489,at:164.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/073.mp3',key:'73:19',from:490,to:491,at:174.800,pageOnly:true})]);
  function rattilTimingRecord(pair,url){return rattilPageTimingRecords.find(q=>q.key===pair.join(':')&&q.url===url)||null}
  function rattilTimedPage(pair,url,time,endTime){const q=rattilTimingRecord(pair,url);if(!q||!Number.isFinite(time)||!Number.isFinite(endTime)||endTime<=q.at)return null;return time>=q.at?q.to:q.from}
  function rattilTimingGeometryOK(record,pair,id){return !!(record&&shamarlyPages&&record.to===record.from+1&&shamarlyPages[id-1]===record.to&&shamarlyPages[id-2]===record.from&&(record.pageOnly===true||rattilAyahStartPage(pair)===record.from))}
