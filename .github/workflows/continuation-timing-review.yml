@@ -49,7 +49,7 @@ jobs:
                   index=r['wordIndex']
                   target=r['nextPageWord']
                   contextMatches=[]
-                  if r['status']=='page-boundary-context-reviewed':
+                  if r.get('status')=='page-boundary-context-reviewed':
                       seq=[norm(w[1]) for w in canonical]
                       anchor=[norm(w) for w in r['nextPageContext'].split()]
                       previous=norm(r['previousPageLastWord'])
@@ -61,7 +61,7 @@ jobs:
                   hits=[w for w in timing[str(a)] if int(w[0])==index] if verified else []
                   item={'surah':s,'ayah':a,'from':r['from'],'to':r['to'],'wordIndex':index,'word':target,'canonicalMatch':verified,'contextMatches':contextMatches,'canonicalWord':cw,'recording':url,'sha256':digest,'hits':hits,'status':'review-only'}
                   if len(hits)==1 and hits[0][3]>=0.7 and hits[0][2]>hits[0][1]: item['status']='timing-candidate'
-                  if r['status']=='page-boundary-context-reviewed' and not verified: item['status']='context-recheck-required'
+                  if r.get('status')=='page-boundary-context-reviewed' and not verified: item['status']='context-recheck-required'
                   if s==4 and a==27:
                       item['pilotMatches']=len(hits)==1 and hits[0][1]==888720
                       if not item['pilotMatches']: item['status']='pilot-mismatch'
