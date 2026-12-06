@@ -1,0 +1,46 @@
+name: Shamarli PDF text diagnostic
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/continuation-pdf-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve verified reference PDF
+        run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o reference.pdf
+          echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  reference.pdf' | sha256sum -c -
+          command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Inspect embedded text and prepare visual review
+        run: |
+          mkdir -p review
+          pdfinfo reference.pdf
+          pdffonts reference.pdf
+          python3 - <<'PY'
+          import json, subprocess, pathlib, unicodedata
+          inv=json.load(open('data/continuation-review.json'))
+          rows=[inv['approvedPilot']]+[r for r in inv['candidates'] if r['surah'] in (32,33)]
+          out=pathlib.Path('review')
+          report=[]
+          for r in rows:
+              p=r['to']
+              txt=subprocess.check_output(['pdftotext','-f',str(p),'-l',str(p),'-layout','reference.pdf','-']).decode('utf-8',errors='replace')
+              arabic=sum(1 for c in txt if unicodedata.category(c).startswith('L') and 'ARABIC' in unicodedata.name(c,''))
+              (out/f'{p:03d}.txt').write_text(txt)
+              subprocess.run(['pdftoppm','-f',str(p),'-l',str(p),'-r','180','-png','-singlefile','reference.pdf',str(out/f'{p:03d}')],check=True)
+              report.append({'surah':r['surah'],'ayah':r['ayah'],'from':r['from'],'to':p,'arabic_letters':arabic,'text_preview':txt[:350],'status':'review-only'})
+              print(json.dumps(report[-1],ensure_ascii=False))
+          (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: continuation-pdf-review
+          path: review/
+          retention-days: 7
