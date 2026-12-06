@@ -321,7 +321,30 @@ const modeSelect=document.createElement('select');for(const [v,t] of [['auto','Ø
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:13',from:393,to:394,at:236.800,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:25',from:394,to:395,at:452.560,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:34',from:395,to:396,at:675.120,pageOnly:true}),
- Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:57',from:397,to:398,at:1122.920,pageOnly:true})]);
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3',key:'40:57',from:397,to:398,at:1122.920,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/041.mp3',key:'41:6',from:400,to:401,at:90.280,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/041.mp3',key:'41:39',from:403,to:404,at:765.880,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/042.mp3',key:'42:3',from:405,to:406,at:26.360,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/042.mp3',key:'42:13',from:406,to:407,at:244.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/042.mp3',key:'42:20',from:407,to:408,at:464.720,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/042.mp3',key:'42:42',from:409,to:410,at:884.040,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/042.mp3',key:'42:51',from:410,to:411,at:1114.840,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/043.mp3',key:'43:25',from:412,to:413,at:344.840,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/043.mp3',key:'43:39',from:413,to:414,at:554.880,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/043.mp3',key:'43:71',from:415,to:416,at:972.920,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/044.mp3',key:'44:20',from:417,to:418,at:183.800,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/045.mp3',key:'45:17',from:420,to:421,at:254.520,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/045.mp3',key:'45:27',from:421,to:422,at:480.560,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/046.mp3',key:'46:18',from:424,to:425,at:392.480,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/047.mp3',key:'47:10',from:427,to:428,at:162.840,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/048.mp3',key:'48:2',from:430,to:431,at:24.680,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/048.mp3',key:'48:11',from:431,to:432,at:204.560,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/048.mp3',key:'48:18',from:432,to:433,at:401.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/049.mp3',key:'49:2',from:434,to:435,at:31.720,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/049.mp3',key:'49:17',from:436,to:437,at:486.200,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/050.mp3',key:'50:14',from:437,to:438,at:175.000,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/051.mp3',key:'51:54',from:441,to:442,at:471.800,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/053.mp3',key:'53:30',from:445,to:446,at:232.720,pageOnly:true})]);
  function rattilTimingRecord(pair,url){return rattilPageTimingRecords.find(q=>q.key===pair.join(':')&&q.url===url)||null}
  function rattilTimedPage(pair,url,time,endTime){const q=rattilTimingRecord(pair,url);if(!q||!Number.isFinite(time)||!Number.isFinite(endTime)||endTime<=q.at)return null;return time>=q.at?q.to:q.from}
  function rattilTimingGeometryOK(record,pair,id){return !!(record&&shamarlyPages&&record.to===record.from+1&&shamarlyPages[id-1]===record.to&&shamarlyPages[id-2]===record.from&&(record.pageOnly===true||rattilAyahStartPage(pair)===record.from))}
