@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "reader": "Wadih Al-Yamani",
+  "policy": {
+    "pageTurn": "first verified pronunciation of the page-start word",
+    "reciterRepeats": "keep the new page visible during reciter's repetition within the same ayah",
+    "userReplay": "reset page tracking when user restarts or repeats the ayah",
+    "confidence": "do not substitute a later higher-confidence occurrence for the first; low-confidence first occurrence remains provisional until listening verification"
+  },
+  "cases": [
+    {
+      "surah": 33,
+      "ayah": 19,
+      "from": 351,
+      "to": 352,
+      "word": "فإذا",
+      "wordIndex": 3,
+      "firstCandidateMs": 415240,
+      "confidence": 0.643,
+      "allHits": [
+        [
+          3,
+          415240,
+          416200,
+          0.643
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 34,
+      "ayah": 22,
+      "from": 360,
+      "to": 361,
+      "word": "ولا",
+      "wordIndex": 14,
+      "firstCandidateMs": 476960,
+      "confidence": 0.506,
+      "allHits": [
+        [
+          14,
+          476960,
+          477640,
+          0.506
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 35,
+      "ayah": 14,
+      "from": 365,
+      "to": 366,
+      "word": "مثل",
+      "wordIndex": 17,
+      "firstCandidateMs": 405560,
+      "confidence": 0.694,
+      "allHits": [
+        [
+          17,
+          405560,
+          406240,
+          0.694
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3",
+      "sha256": "ed6d6685770733d76d4096390ec5fd6e9451d74457abf49bb86a418d1fb2bf82",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 35,
+      "ayah": 28,
+      "from": 366,
+      "to": 367,
+      "word": "إن",
+      "wordIndex": 14,
+      "firstCandidateMs": 641080,
+      "confidence": 0.687,
+      "allHits": [
+        [
+          14,
+          641080,
+          643280,
+          0.687
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3",
+      "sha256": "ed6d6685770733d76d4096390ec5fd6e9451d74457abf49bb86a418d1fb2bf82",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 36,
+      "ayah": 15,
+      "from": 369,
+      "to": 370,
+      "word": "إلا",
+      "wordIndex": 14,
+      "firstCandidateMs": 171320,
+      "confidence": 0.677,
+      "allHits": [
+        [
+          14,
+          171320,
+          172120,
+          0.677
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3",
+      "sha256": "c4ff12f45605d864a4e4e67adcd81b30f66b4661b114e39d3362f635c8445075",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 41,
+      "ayah": 47,
+      "from": 404,
+      "to": 405,
+      "word": "ما",
+      "wordIndex": 25,
+      "firstCandidateMs": 985720,
+      "confidence": 0.67,
+      "allHits": [
+        [
+          25,
+          985720,
+          986160,
+          0.67
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/041.mp3",
+      "sha256": "2f507f87e082409af1a98dc42245d12eedbef57701d49c0fb3e21e0906099e6d",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Single alignment candidate; not independently heard."
+    },
+    {
+      "surah": 45,
+      "ayah": 5,
+      "from": 419,
+      "to": 420,
+      "word": "من",
+      "wordIndex": 9,
+      "firstCandidateMs": 46000,
+      "confidence": 0.086,
+      "allHits": [
+        [
+          9,
+          46000,
+          46400,
+          0.086
+        ],
+        [
+          9,
+          53880,
+          54280,
+          0.642
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/045.mp3",
+      "sha256": "3c7077e8d62523b3392785a2041e12e6383f016ef16e034e65599edcbb8e78ed",
+      "status": "awaiting-listening-confirmation",
+      "notes": "Use first occurrence if confirmed; later occurrence is not the target."
+    }
+  ]
+}
