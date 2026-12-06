@@ -222,6 +222,667 @@
       ],
       "status": "timing-candidate",
       "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 34,
+      "ayah": 3,
+      "from": 358,
+      "to": 359,
+      "wordIndex": 23,
+      "word": "ولا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        23
+      ],
+      "canonicalWord": [
+        [
+          23,
+          "وَلَآ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "hits": [
+        [
+          23,
+          58200,
+          59720,
+          0.84
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 34,
+      "ayah": 13,
+      "from": 359,
+      "to": 360,
+      "wordIndex": 9,
+      "word": "كالجواب",
+      "canonicalMatch": true,
+      "contextMatches": [
+        9
+      ],
+      "canonicalWord": [
+        [
+          9,
+          "كَٱلۡجَوَابِ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "hits": [
+        [
+          9,
+          261560,
+          262880,
+          0.782
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 34,
+      "ayah": 22,
+      "from": 360,
+      "to": 361,
+      "wordIndex": 14,
+      "word": "ولا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        14
+      ],
+      "canonicalWord": [
+        [
+          14,
+          "وَلَا"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "hits": [
+        [
+          14,
+          476960,
+          477640,
+          0.506
+        ]
+      ],
+      "status": "review-only",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-low-confidence"
+    },
+    {
+      "surah": 34,
+      "ayah": 33,
+      "from": 361,
+      "to": 362,
+      "wordIndex": null,
+      "word": "استكبروا",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
+    },
+    {
+      "surah": 34,
+      "ayah": 43,
+      "from": 362,
+      "to": 363,
+      "wordIndex": null,
+      "word": "عليهم",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3",
+      "sha256": "2788b5b826f39735394e60d32246df7a84809ee07018bf5851142c8789517de9",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
+    },
+    {
+      "surah": 35,
+      "ayah": 8,
+      "from": 364,
+      "to": 365,
+      "wordIndex": 16,
+      "word": "فلا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        16
+      ],
+      "canonicalWord": [
+        [
+          16,
+          "فَلَا"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3",
+      "sha256": "ed6d6685770733d76d4096390ec5fd6e9451d74457abf49bb86a418d1fb2bf82",
+      "hits": [
+        [
+          16,
+          186600,
+          187240,
+          0.986
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 35,
+      "ayah": 14,
+      "from": 365,
+      "to": 366,
+      "wordIndex": 17,
+      "word": "مثل",
+      "canonicalMatch": true,
+      "contextMatches": [
+        17
+      ],
+      "canonicalWord": [
+        [
+          17,
+          "مِثۡلُ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3",
+      "sha256": "ed6d6685770733d76d4096390ec5fd6e9451d74457abf49bb86a418d1fb2bf82",
+      "hits": [
+        [
+          17,
+          405560,
+          406240,
+          0.694
+        ]
+      ],
+      "status": "review-only",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-low-confidence"
+    },
+    {
+      "surah": 35,
+      "ayah": 28,
+      "from": 366,
+      "to": 367,
+      "wordIndex": null,
+      "word": "إن",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3",
+      "sha256": "ed6d6685770733d76d4096390ec5fd6e9451d74457abf49bb86a418d1fb2bf82",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
+    },
+    {
+      "surah": 36,
+      "ayah": 15,
+      "from": 369,
+      "to": 370,
+      "wordIndex": 14,
+      "word": "إلا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        14
+      ],
+      "canonicalWord": [
+        [
+          14,
+          "إِلَّا"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3",
+      "sha256": "c4ff12f45605d864a4e4e67adcd81b30f66b4661b114e39d3362f635c8445075",
+      "hits": [
+        [
+          14,
+          171320,
+          172120,
+          0.677
+        ]
+      ],
+      "status": "review-only",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-low-confidence"
+    },
+    {
+      "surah": 36,
+      "ayah": 49,
+      "from": 371,
+      "to": 372,
+      "wordIndex": 6,
+      "word": "تأخذهم",
+      "canonicalMatch": true,
+      "contextMatches": [
+        6
+      ],
+      "canonicalWord": [
+        [
+          6,
+          "تَأۡخُذُهُمۡ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3",
+      "sha256": "c4ff12f45605d864a4e4e67adcd81b30f66b4661b114e39d3362f635c8445075",
+      "hits": [
+        [
+          6,
+          589600,
+          590880,
+          0.863
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 36,
+      "ayah": 67,
+      "from": 372,
+      "to": 373,
+      "wordIndex": null,
+      "word": "مكانتهم",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3",
+      "sha256": "c4ff12f45605d864a4e4e67adcd81b30f66b4661b114e39d3362f635c8445075",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
+    },
+    {
+      "surah": 37,
+      "ayah": 22,
+      "from": 374,
+      "to": 375,
+      "wordIndex": 3,
+      "word": "ظلموا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        3
+      ],
+      "canonicalWord": [
+        [
+          3,
+          "ظَلَمُواْ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/037.mp3",
+      "sha256": "ce7f8dc8c82bb79c4d7fd5819f7302e30bc97f393a370a2af070cbe7b5a7489b",
+      "hits": [
+        [
+          3,
+          170120,
+          171040,
+          0.921
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 37,
+      "ayah": 141,
+      "from": 378,
+      "to": 379,
+      "wordIndex": 2,
+      "word": "فكان",
+      "canonicalMatch": true,
+      "contextMatches": [
+        2
+      ],
+      "canonicalWord": [
+        [
+          2,
+          "فَكَانَ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/037.mp3",
+      "sha256": "ce7f8dc8c82bb79c4d7fd5819f7302e30bc97f393a370a2af070cbe7b5a7489b",
+      "hits": [
+        [
+          2,
+          1066320,
+          1067240,
+          0.79
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 38,
+      "ayah": 9,
+      "from": 380,
+      "to": 381,
+      "wordIndex": 4,
+      "word": "رحمة",
+      "canonicalMatch": true,
+      "contextMatches": [
+        4
+      ],
+      "canonicalWord": [
+        [
+          4,
+          "رَحۡمَةِ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/038.mp3",
+      "sha256": "92a7cc704830fbcedaa16fb3d2f39dcd17c81ea2760d505a260cec6c14ccd8df",
+      "hits": [
+        [
+          4,
+          110680,
+          111560,
+          0.745
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 38,
+      "ayah": 24,
+      "from": 381,
+      "to": 382,
+      "wordIndex": 20,
+      "word": "الصالحات",
+      "canonicalMatch": true,
+      "contextMatches": [
+        20
+      ],
+      "canonicalWord": [
+        [
+          20,
+          "ٱلصَّٰلِحَٰتِ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/038.mp3",
+      "sha256": "92a7cc704830fbcedaa16fb3d2f39dcd17c81ea2760d505a260cec6c14ccd8df",
+      "hits": [
+        [
+          20,
+          313840,
+          315400,
+          0.914
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 38,
+      "ayah": 79,
+      "from": 384,
+      "to": 385,
+      "wordIndex": null,
+      "word": "إلى",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/038.mp3",
+      "sha256": "92a7cc704830fbcedaa16fb3d2f39dcd17c81ea2760d505a260cec6c14ccd8df",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
+    },
+    {
+      "surah": 39,
+      "ayah": 5,
+      "from": 385,
+      "to": 386,
+      "wordIndex": 16,
+      "word": "كل",
+      "canonicalMatch": true,
+      "contextMatches": [
+        16
+      ],
+      "canonicalWord": [
+        [
+          16,
+          "كُلࣱّ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/039.mp3",
+      "sha256": "f5b835d06addb88c6ed0606312bb673ce8a2be81d6de7435694b171b9db1f5e9",
+      "hits": [
+        [
+          16,
+          104520,
+          106240,
+          0.872
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 39,
+      "ayah": 23,
+      "from": 387,
+      "to": 388,
+      "wordIndex": 13,
+      "word": "ربهم",
+      "canonicalMatch": true,
+      "contextMatches": [
+        13
+      ],
+      "canonicalWord": [
+        [
+          13,
+          "رَبَّهُمۡ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/039.mp3",
+      "sha256": "f5b835d06addb88c6ed0606312bb673ce8a2be81d6de7435694b171b9db1f5e9",
+      "hits": [
+        [
+          13,
+          579520,
+          581400,
+          0.824
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 39,
+      "ayah": 46,
+      "from": 389,
+      "to": 390,
+      "wordIndex": 13,
+      "word": "في",
+      "canonicalMatch": true,
+      "contextMatches": [
+        13
+      ],
+      "canonicalWord": [
+        [
+          13,
+          "فِي"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/039.mp3",
+      "sha256": "f5b835d06addb88c6ed0606312bb673ce8a2be81d6de7435694b171b9db1f5e9",
+      "hits": [
+        [
+          13,
+          1022640,
+          1023080,
+          0.989
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 40,
+      "ayah": 13,
+      "from": 393,
+      "to": 394,
+      "wordIndex": 7,
+      "word": "من",
+      "canonicalMatch": true,
+      "contextMatches": [
+        7
+      ],
+      "canonicalWord": [
+        [
+          7,
+          "مِّنَ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3",
+      "sha256": "352c5211841a847769675b17377e77ec6db3c857b8dbd32afb60017546ee222e",
+      "hits": [
+        [
+          7,
+          236800,
+          237200,
+          0.928
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 40,
+      "ayah": 25,
+      "from": 394,
+      "to": 395,
+      "wordIndex": 6,
+      "word": "قالوا",
+      "canonicalMatch": true,
+      "contextMatches": [
+        6
+      ],
+      "canonicalWord": [
+        [
+          6,
+          "قَالُواْ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3",
+      "sha256": "352c5211841a847769675b17377e77ec6db3c857b8dbd32afb60017546ee222e",
+      "hits": [
+        [
+          6,
+          452560,
+          453160,
+          0.853
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 40,
+      "ayah": 34,
+      "from": 395,
+      "to": 396,
+      "wordIndex": 17,
+      "word": "قلتم",
+      "canonicalMatch": true,
+      "contextMatches": [
+        17
+      ],
+      "canonicalWord": [
+        [
+          17,
+          "قُلۡتُمۡ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3",
+      "sha256": "352c5211841a847769675b17377e77ec6db3c857b8dbd32afb60017546ee222e",
+      "hits": [
+        [
+          17,
+          675120,
+          676080,
+          0.902
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 40,
+      "ayah": 57,
+      "from": 397,
+      "to": 398,
+      "wordIndex": 5,
+      "word": "من",
+      "canonicalMatch": true,
+      "contextMatches": [
+        5
+      ],
+      "canonicalWord": [
+        [
+          5,
+          "مِنۡ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3",
+      "sha256": "352c5211841a847769675b17377e77ec6db3c857b8dbd32afb60017546ee222e",
+      "hits": [
+        [
+          5,
+          1122920,
+          1123320,
+          0.986
+        ]
+      ],
+      "status": "timing-candidate",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "eligible-page-only-trial"
+    },
+    {
+      "surah": 40,
+      "ayah": 67,
+      "from": 398,
+      "to": 399,
+      "wordIndex": null,
+      "word": "من",
+      "canonicalMatch": false,
+      "contextMatches": [],
+      "canonicalWord": [],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/040.mp3",
+      "sha256": "352c5211841a847769675b17377e77ec6db3c857b8dbd32afb60017546ee222e",
+      "hits": [],
+      "status": "context-recheck-required",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+      "activation": "hold-context-recheck"
     }
-  ]
+  ],
+  "latestReviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
 }
