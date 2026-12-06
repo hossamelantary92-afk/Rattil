@@ -344,7 +344,29 @@ const modeSelect=document.createElement('select');for(const [v,t] of [['auto','Ø
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/049.mp3',key:'49:17',from:436,to:437,at:486.200,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/050.mp3',key:'50:14',from:437,to:438,at:175.000,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/051.mp3',key:'51:54',from:441,to:442,at:471.800,pageOnly:true}),
- Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/053.mp3',key:'53:30',from:445,to:446,at:232.720,pageOnly:true})]);
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/053.mp3',key:'53:30',from:445,to:446,at:232.720,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/054.mp3',key:'54:37',from:448,to:449,at:350.760,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/055.mp3',key:'55:33',from:450,to:451,at:265.760,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/056.mp3',key:'56:47',from:453,to:454,at:279.440,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/057.mp3',key:'57:26',from:458,to:459,at:660.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/058.mp3',key:'58:3',from:459,to:460,at:79.280,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/059.mp3',key:'59:2',from:462,to:463,at:57.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/059.mp3',key:'59:10',from:463,to:464,at:285.360,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/060.mp3',key:'60:1',from:465,to:466,at:70.360,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/060.mp3',key:'60:9',from:466,to:467,at:276.760,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/063.mp3',key:'63:9',from:471,to:472,at:208.080,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/064.mp3',key:'64:17',from:473,to:474,at:336.640,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/065.mp3',key:'65:4',from:474,to:475,at:152.280,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/065.mp3',key:'65:12',from:475,to:476,at:371.600,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/066.mp3',key:'66:6',from:476,to:477,at:172.760,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/067.mp3',key:'67:12',from:478,to:479,at:163.800,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/067.mp3',key:'67:26',from:479,to:480,at:372.720,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/068.mp3',key:'68:41',from:481,to:482,at:325.800,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/069.mp3',key:'69:6',from:482,to:483,at:37.320,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/070.mp3',key:'70:4',from:484,to:485,at:33.040,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/071.mp3',key:'71:7',from:486,to:487,at:97.200,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/071.mp3',key:'71:28',from:487,to:488,at:315.000,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/075.mp3',key:'75:12',from:493,to:494,at:68.600,pageOnly:true})]);
  function rattilTimingRecord(pair,url){return rattilPageTimingRecords.find(q=>q.key===pair.join(':')&&q.url===url)||null}
  function rattilTimedPage(pair,url,time,endTime){const q=rattilTimingRecord(pair,url);if(!q||!Number.isFinite(time)||!Number.isFinite(endTime)||endTime<=q.at)return null;return time>=q.at?q.to:q.from}
  function rattilTimingGeometryOK(record,pair,id){return !!(record&&shamarlyPages&&record.to===record.from+1&&shamarlyPages[id-1]===record.to&&shamarlyPages[id-2]===record.from&&(record.pageOnly===true||rattilAyahStartPage(pair)===record.from))}
