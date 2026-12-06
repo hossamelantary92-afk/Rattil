@@ -1,0 +1,101 @@
+name: Automatic Shamarli boundary candidates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/automatic-boundaries.yml'
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Arabic recognition
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ara
+          pip install PyMuPDF==1.26.5
+      - name: Download source files
+        run: |
+          curl -fL --retry 3 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o reference.pdf
+          echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  reference.pdf' | sha256sum -c -
+          curl -fL --retry 3 'https://raw.githubusercontent.com/Mr-DDDAlKilanny/Shamarly/master/shamerly.db' -o reference.db
+          echo 'c051b3314bf056ea2524943364c9e7bf10e1547900e0edef5d7419ea9147a40a  reference.db' | sha256sum -c -
+          curl -fL --retry 3 'https://api.alquran.cloud/v1/quran/quran-uthmani' -o quran.json
+      - name: Match recognized page prefixes against canonical verses
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures as cf,collections,difflib,fitz,json,os,re,sqlite3,subprocess,unicodedata
+          doc=fitz.open('reference.pdf')
+          assert len(doc)==523
+          db=sqlite3.connect('reference.db')
+          ends=collections.defaultdict(list)
+          for p,s,a in db.execute('SELECT page,sura,ayah FROM mushaf WHERE ayah>0 ORDER BY sura,ayah'):
+              ends[p].append((s,a))
+          assert sum(map(len,ends.values()))==6236 and set(ends)==set(range(2,523))
+          canonical={(s['number'],a['numberInSurah']):a['text'] for s in json.load(open('quran.json'))['data']['surahs'] for a in s['ayahs']}
+          assert len(canonical)==6236
+          def norm(t):
+              t=t.replace('ٱ','ا').replace('ى','ي').replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ـ','')
+              return ''.join(c for c in t if 'ا'<=c<='ي' and not unicodedata.category(c).startswith('M'))
+          def tokens(t):
+              return [v for w in t.split() if (v:=norm(w))]
+          inv=json.load(open('data/continuation-review.json'))
+          known={r['from']:r for r in [inv['approvedPilot']]+inv['candidates']}
+          timing={(r['surah'],r['ayah']):r for r in json.load(open('data/continuation-timing-candidates.json'))['rows']}
+          os.makedirs('ocr',exist_ok=True)
+          for n in range(2,523):
+              p=doc[n-1]; r=p.rect
+              clip=fitz.Rect(r.x0+r.width*.08,r.y0+r.height*.13,r.x1-r.width*.08,r.y0+r.height*.42)
+              p.get_pixmap(matrix=fitz.Matrix(2.6,2.6),clip=clip,alpha=False,colorspace=fitz.csGRAY).save(f'ocr/{n}.png')
+          def recognize(n):
+              try:
+                  return n,subprocess.check_output(['tesseract',f'ocr/{n}.png','stdout','-l','ara','--psm','6'],stderr=subprocess.DEVNULL,timeout=35).decode()
+              except Exception:
+                  return n,''
+          with cf.ThreadPoolExecutor(max_workers=3) as pool:
+              raw=dict(pool.map(recognize,range(2,523)))
+          def score(a,b):
+              return difflib.SequenceMatcher(None,a,b,autojunk=False).ratio()
+          rows=[]
+          for p in range(2,522):
+              pair=ends[p+1][0]
+              original=canonical[pair]
+              words=tokens(original)
+              # Some canonical sources prefix the basmala to first verses.
+              if pair[1]==1 and pair[0] not in (1,9) and words[:4]==tokens('بسم الله الرحمن الرحيم'):
+                  words=words[4:]
+              o=tokens(raw[p+1])
+              options=[]
+              for i in range(len(words)):
+                  for off in range(min(12,len(o))):
+                      n=min(5,len(words)-i,len(o)-off)
+                      if n<3:continue
+                      value=score(' '.join(words[i:i+n]),' '.join(o[off:off+n]))
+                      options.append((value,i,off,n))
+              by_index={}
+              for item in options:
+                  if item[1] not in by_index or item>by_index[item[1]]:by_index[item[1]]=item
+              ranked=sorted(by_index.values(),reverse=True)
+              best=ranked[0] if ranked else (0,-1,-1,0)
+              margin=best[0]-(ranked[1][0] if len(ranked)>1 else 0)
+              row={'from':p,'to':p+1,'surah':pair[0],'ayah':pair[1],'candidateWordIndex':best[1]+1 if best[1]>=0 else None,'score':round(best[0],4),'margin':round(margin,4),'ocrOffset':best[2],'matchedWords':best[3],'status':'review-only'}
+              if p in known:
+                  k=known[p];expected=k.get('wordIndex') or timing.get(pair,{}).get('wordIndex')
+                  row['expectedWordIndex']=expected
+                  row['benchmarkMatch']=expected==row['candidateWordIndex']
+              # No production activation: OCR scores are not calibrated probabilities.
+              row['strongCandidate']=best[0]>=.90 and margin>=.12 and best[2]<=2 and best[3]>=4
+              rows.append(row)
+          benchmark=[r for r in rows if 'benchmarkMatch' in r]
+          strong=[r for r in benchmark if r['strongCandidate']]
+          summary={'boundaries':len(rows),'benchmarkTotal':len(benchmark),'benchmarkMatches':sum(r['benchmarkMatch'] for r in benchmark),'strongBenchmarkCount':len(strong),'strongBenchmarkMatches':sum(r['benchmarkMatch'] for r in strong),'newStrongContinuationCandidates':sum(r['strongCandidate'] and (r['candidateWordIndex'] or 0)>1 and 'benchmarkMatch' not in r for r in rows),'status':'review-only'}
+          json.dump({'summary':summary,'rows':rows},open('automatic-boundaries.json','w'),indent=2)
+          print(json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: automatic-boundary-candidates
+          path: automatic-boundaries.json
