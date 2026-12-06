@@ -1,0 +1,73 @@
+name: Audio boundary diagnostic
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/audio-boundary-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Download exact recording and timing catalog
+        run: |
+          curl --fail --location --retry 2 --max-time 180 'https://cdn.mp3quran.net/audio/wadee-yamani/r1/004.mp3' -o recording.mp3
+          echo '85dbdadd17ba28c94060b8dc12150d8bfe90e2bcd70b0debe44387df21c5aad7  recording.mp3' | sha256sum -c -
+          curl --fail --location --retry 2 'https://www.mp3quran.net/api/v3/ayat_timing/reads' -o reads.json
+          python - <<'PY'
+          import json, urllib.request
+          reads=json.load(open('reads.json'))
+          target='https://cdn.mp3quran.net/audio/wadee-yamani/r1'
+          matches=[r for r in reads if str(r.get('folder_url','')).rstrip('/')==target]
+          assert len(matches)==1, matches
+          url='https://www.mp3quran.net/api/v3/ayat_timing?surah=4&read='+str(matches[0]['id'])
+          with urllib.request.urlopen(url,timeout=45) as r: data=json.load(r)
+          rows=[r for r in data if int(r['ayah']) in (26,27,28)]
+          print(json.dumps(rows))
+          t=next(r for r in rows if int(r['ayah'])==27)
+          a=float(t['start_time'])/1000
+          assert 0<a<888.720
+          open('boundary.txt','w').write(str(a))
+          PY
+      - name: Measure low-energy intervals around verse 27
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python - <<'PY'
+          import subprocess, math, array, json
+          a=float(open('boundary.txt').read())
+          start=max(0,a-2)
+          raw=subprocess.check_output(['ffmpeg','-v','error','-ss',str(start),'-i','recording.mp3','-t','5','-ac','1','-ar','16000','-f','s16le','-'])
+          x=array.array('h',raw)
+          n=160
+          frames=[]
+          for i in range(0,len(x)-n+1,n):
+              rms=math.sqrt(sum(v*v for v in x[i:i+n])/n)
+              frames.append(20*math.log10(max(rms,0.01)/32768))
+          result={'api_start_seconds':a,'window_start_seconds':start,'frame_ms':10,'silence_candidates':[]}
+          for threshold in [-35,-40,-45,-50,-55]:
+              runs=[]
+              left=None
+              for i,db in enumerate(frames+[0]):
+                  if db<threshold:
+                      if left is None: left=i
+                  elif left is not None:
+                      if i-left>=8:
+                          runs.append({'start':round(start+left/100,3),'end':round(start+i/100,3),'duration_ms':(i-left)*10})
+                      left=None
+              result['silence_candidates'].append({'threshold_dbfs':threshold,'intervals':runs})
+          print(json.dumps(result,indent=2))
+          open('boundary-report.json','w').write(json.dumps(result,indent=2))
+          with open('energy.csv','w') as f:
+              f.write('time_seconds,rms_dbfs\n')
+              for i,db in enumerate(frames): f.write(f'{start+i/100:.3f},{db:.2f}\n')
+          PY
+          cat boundary-report.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-boundary-report
+          path: |
+            boundary-report.json
+            energy.csv
+          retention-days: 7
