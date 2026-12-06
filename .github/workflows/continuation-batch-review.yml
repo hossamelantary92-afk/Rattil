@@ -1,4 +1,4 @@
-name: Shamarli next 24 continuation boundaries
+name: Shamarli next 30 continuation boundaries
 on:
   workflow_dispatch:
   push:
@@ -21,8 +21,8 @@ jobs:
           import json, subprocess, pathlib
           from PIL import Image, ImageDraw
           inv=json.load(open('data/continuation-review.json'))
-          rows=[r for r in inv['candidates'] if r['status']=='geometry-unverified'][:24]
-          assert len(rows)==24
+          rows=[r for r in inv['candidates'] if r['status']=='geometry-unverified'][:30]
+          assert len(rows)==30
           out=pathlib.Path('review'); out.mkdir(exist_ok=True)
           cache={}
           def render(p):
@@ -48,11 +48,11 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: shamarli-next-24-boundaries
+          name: shamarli-next-30-boundaries
           path: review/boundary-*.png
           retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
-          name: shamarli-next-24-inventory
+          name: shamarli-next-30-inventory
           path: review/inventory.json
           retention-days: 14
