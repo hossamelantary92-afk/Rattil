@@ -38,6 +38,20 @@ jobs:
               obj=json.loads(z.read(n))
               report['samples'][n]=obj
               print('SAMPLE',n,json.dumps(obj,ensure_ascii=False)[:12000])
+          import csv,io
+          root='quran-word-timings-mp3quran-v3.7/'
+          rows=list(csv.DictReader(io.StringIO(z.read(root+'audio-sha256.csv').decode('utf-8-sig'))))
+          matched=[r for r in rows if sha in [str(v).lower() for v in r.values()]]
+          print('HASH MATCH',json.dumps(matched,ensure_ascii=False))
+          assert matched, 'Audio fingerprint not found in dataset'
+          obj=json.loads(z.read(root+'timings/wadee-yamani/004.json'))
+          print('AYAH 27',json.dumps(obj['27']))
+          words=json.loads(z.read(root+'hafs-words.json'))
+          print('WORDS STRUCTURE',str(words)[:700])
+          if isinstance(words,dict):
+              print('WORDS 4:27',str(words.get('4:27',words.get('4',{})))[:3000])
+          report['hash_match']=matched
+          report['ayah27']=obj['27']
           print('AUDIO SHA256',sha)
           Path('sample-report.json').write_text(json.dumps(report,ensure_ascii=False))
           assert candidates, 'No matching candidate path; inspect archive layout'
