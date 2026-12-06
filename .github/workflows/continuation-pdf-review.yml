@@ -27,6 +27,8 @@ jobs:
           inv=json.load(open('data/continuation-review.json'))
           rows=[inv['approvedPilot']]+[r for r in inv['candidates'] if r['surah'] in (32,33)]
           out=pathlib.Path('review')
+          for p in sorted({r['from'] for r in rows}):
+              subprocess.run(['pdftoppm','-f',str(p),'-l',str(p),'-r','180','-png','-singlefile','reference.pdf',str(out/f'{p:03d}')],check=True)
           report=[]
           for r in rows:
               p=r['to']
