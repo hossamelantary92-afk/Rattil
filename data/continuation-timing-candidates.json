@@ -1,0 +1,225 @@
+{
+  "status": "review-only",
+  "source": "https://huggingface.co/datasets/voltarostudio/quran-word-timings-mp3quran",
+  "attribution": "Quran Word Timings MP3Quran v3.7, Voltaro Studio (CC BY 4.0)",
+  "run": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47664187391",
+  "rows": [
+    {
+      "surah": 4,
+      "ayah": 27,
+      "from": 68,
+      "to": 69,
+      "wordIndex": 9,
+      "word": "الشهوات",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          9,
+          "ٱلشَّهَوَٰتِ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/004.mp3",
+      "sha256": "85dbdadd17ba28c94060b8dc12150d8bfe90e2bcd70b0debe44387df21c5aad7",
+      "hits": [
+        [
+          9,
+          888720,
+          889960,
+          0.774
+        ]
+      ],
+      "status": "timing-candidate",
+      "pilotMatches": true,
+      "activation": "approved-pilot"
+    },
+    {
+      "surah": 32,
+      "ayah": 20,
+      "from": 348,
+      "to": 349,
+      "wordIndex": 3,
+      "word": "فسقوا",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          3,
+          "فَسَقُواْ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/032.mp3",
+      "sha256": "0868f3132172feb96e2af4a525df203bca41eef99ec6e58917cf140e81efb29d",
+      "hits": [
+        [
+          3,
+          347320,
+          348200,
+          0.878
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 33,
+      "ayah": 19,
+      "from": 351,
+      "to": 352,
+      "wordIndex": 3,
+      "word": "فإذا",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          3,
+          "فَإِذَا"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          3,
+          415240,
+          416200,
+          0.643
+        ]
+      ],
+      "status": "review-only",
+      "activation": "hold-low-confidence"
+    },
+    {
+      "surah": 33,
+      "ayah": 27,
+      "from": 352,
+      "to": 353,
+      "wordIndex": 2,
+      "word": "أرضهم",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          2,
+          "أَرۡضَهُمۡ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          2,
+          624400,
+          625520,
+          0.979
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 33,
+      "ayah": 35,
+      "from": 353,
+      "to": 354,
+      "wordIndex": 10,
+      "word": "والصابرين",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          10,
+          "وَٱلصَّٰبِرِينَ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          10,
+          833000,
+          834800,
+          0.921
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 33,
+      "ayah": 51,
+      "from": 355,
+      "to": 356,
+      "wordIndex": 17,
+      "word": "أدنى",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          17,
+          "أَدۡنَىٰٓ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          17,
+          1289280,
+          1291560,
+          0.725
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 33,
+      "ayah": 57,
+      "from": 356,
+      "to": 357,
+      "wordIndex": 5,
+      "word": "ورسوله",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          5,
+          "وَرَسُولَهُۥ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          5,
+          1549360,
+          1550960,
+          0.806
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    },
+    {
+      "surah": 33,
+      "ayah": 69,
+      "from": 357,
+      "to": 358,
+      "wordIndex": 13,
+      "word": "وكان",
+      "canonicalMatch": true,
+      "canonicalWord": [
+        [
+          13,
+          "وَكَانَ"
+        ]
+      ],
+      "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
+      "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
+      "hits": [
+        [
+          13,
+          1786320,
+          1787240,
+          0.839
+        ]
+      ],
+      "status": "timing-candidate",
+      "activation": "pending-geometry-and-playback-review"
+    }
+  ]
+}
