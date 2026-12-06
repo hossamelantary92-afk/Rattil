@@ -1,0 +1,51 @@
+name: Wadih final audio review clips
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/continuation-audio-review.yml'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify recordings and extract review clips
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, hashlib, pathlib, subprocess
+          queue=json.load(open('data/continuation-final-review-queue.json'))['items']
+          timings=json.load(open('data/continuation-timing-candidates.json'))['rows']
+          rows=[r for r in queue if r['reason']=='hold-low-confidence']
+          assert len(rows)==7
+          out=pathlib.Path('review-audio');out.mkdir(exist_ok=True)
+          cache=pathlib.Path('recordings');cache.mkdir(exist_ok=True)
+          report=[]
+          for r in rows:
+              t=next(x for x in timings if (x['surah'],x['ayah'])==(r['surah'],r['ayah']))
+              s,a=r['surah'],r['ayah']
+              url=f'https://cdn.mp3quran.net/audio/wadee-yamani/r1/{s:03d}.mp3'
+              assert t['recording']==url
+              p=cache/f'{s:03d}.mp3'
+              if not p.exists():
+                  with urllib.request.urlopen(url,timeout=120) as f: p.write_bytes(f.read())
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==t['sha256']
+              hits=t['hits'];assert hits and all(h[0]==r['wordIndex'] for h in hits)
+              for n,h in enumerate(hits,1):
+                  start=max(0,h[1]/1000-5)
+                  duration=h[2]/1000-start+5
+                  name=f'{s:03d}-{a:03d}-{n}'
+                  subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-ss',str(start),'-i',str(p),'-t',str(duration),'-vn','-c:a','pcm_s16le',str(out/(name+'.wav'))],check=True)
+                  subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',str(out/(name+'.wav')),'-lavfi','showwavespic=s=1400x300:colors=black','-frames:v','1','-threads','1',str(out/(name+'.png'))],check=True)
+                  item={'surah':s,'ayah':a,'word':r['word'],'wordIndex':r['wordIndex'],'candidateMs':h[1],'confidence':h[3],'clipStartMs':round(start*1000),'candidateOffsetMs':h[1]-round(start*1000),'file':name+'.wav','waveform':name+'.png','status':'listening-required','recordingSha256':t['sha256']}
+                  report.append(item);print(json.dumps(item,ensure_ascii=False))
+          assert len(report)==8
+          (out/'manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wadih-final-audio-review
+          path: review-audio/
+          retention-days: 14
