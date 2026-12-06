@@ -51,13 +51,14 @@ jobs:
                   contextMatches=[]
                   if r.get('status')=='page-boundary-context-reviewed':
                       seq=[norm(w[1]) for w in canonical]
-                      anchor=[norm(w) for w in r['nextPageContext'].split()]
-                      previous=norm(r['previousPageLastWord'])
-                      if anchor and anchor[0]==norm(target) and previous:
+                      correction=r.get('canonicalContext') or {}
+                      anchor=[norm(w) for w in correction.get('following',r['nextPageContext']).split()]
+                      previous=norm(correction.get('previous',r['previousPageLastWord']))
+                      if anchor and previous:
                           contextMatches=[int(canonical[i][0]) for i in range(1,len(seq)) if seq[i-1]==previous and seq[i:i+len(anchor)]==anchor]
-                      index=contextMatches[0] if len(contextMatches)==1 else None
+                      index=contextMatches[0] if len(contextMatches)==1 and (not correction or contextMatches[0]==correction['expectedIndex']) else None
                   cw=[w for w in canonical if int(w[0])==index]
-                  verified=len(cw)==1 and (norm(cw[0][1])==norm(target) or (s,a,index,target,cw[0][1]) in {(33,51,17,'أدنى','أَدۡنَىٰٓ')})
+                  verified=len(cw)==1 and (norm(cw[0][1])==norm(target) or (r.get('canonicalContext') and contextMatches==[index] and norm(cw[0][1])==anchor[0]) or (s,a,index,target,cw[0][1]) in {(33,51,17,'أدنى','أَدۡنَىٰٓ')})
                   hits=[w for w in timing[str(a)] if int(w[0])==index] if verified else []
                   item={'surah':s,'ayah':a,'from':r['from'],'to':r['to'],'wordIndex':index,'word':target,'canonicalMatch':verified,'contextMatches':contextMatches,'canonicalWord':cw,'recording':url,'sha256':digest,'hits':hits,'status':'review-only'}
                   if len(hits)==1 and hits[0][3]>=0.7 and hits[0][2]>hits[0][1]: item['status']='timing-candidate'
