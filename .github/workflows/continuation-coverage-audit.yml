@@ -1,0 +1,71 @@
+name: Shamarli independent page boundary audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/continuation-coverage-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve pinned reference and coordinate database
+        run: |
+          curl -fL --retry 3 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o reference.pdf
+          echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  reference.pdf' | sha256sum -c -
+          curl -fL --retry 3 --max-time 120 'https://raw.githubusercontent.com/Mr-DDDAlKilanny/Shamarly/master/shamerly.db' -o reference.db
+          echo 'c051b3314bf056ea2524943364c9e7bf10e1547900e0edef5d7419ea9147a40a  reference.db' | sha256sum -c -
+          python3 -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+      - name: Prepare complete independent boundary contact sheets
+        run: |
+          python3 - <<'PY'
+          import json,sqlite3,pathlib,fitz,collections
+          from PIL import Image,ImageDraw
+          doc=fitz.open('reference.pdf');assert len(doc)==523
+          db=sqlite3.connect('reference.db')
+          ends=collections.defaultdict(list)
+          for p,s,a,x,y in db.execute('SELECT page,sura,ayah,x,y FROM mushaf WHERE ayah>0 ORDER BY sura,ayah'):
+              ends[p].append((s,a,x,y))
+          assert set(ends)==set(range(2,523))
+          assert sum(map(len,ends.values()))==6236
+          inv=json.load(open('data/continuation-review.json'))
+          known={r['from']:r for r in [inv['approvedPilot']]+inv['candidates']}
+          assert len(known)==92
+          out=pathlib.Path('boundary-audit');out.mkdir()
+          rows=[]
+          def crop(page,top):
+              p=doc[page-1];r=p.rect
+              clip=fitz.Rect(r.x0,r.y0 if top else r.y0+r.height*.66,r.x1,r.y0+r.height*.34 if top else r.y1)
+              pix=p.get_pixmap(matrix=fitz.Matrix(1.8,1.8),clip=clip,colorspace=fitz.csRGB,alpha=False)
+              im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
+              im.thumbnail((1000,550))
+              return im
+          for n in range(2,522):
+              last=ends[n][-1];first=ends[n+1][0]
+              item={'from':n,'to':n+1,'lastVerseEnd':list(last),'nextVerseEnd':list(first),'known':n in known,'status':'visual-review-required'}
+              if n in known:
+                  item['inventoryAyah']=[known[n]['surah'],known[n]['ayah']]
+                  item['inventoryMatchesNextEnd']=item['inventoryAyah']==list(first[:2])
+              rows.append(item)
+              a,b=crop(n,False),crop(n+1,True)
+              canvas=Image.new('RGB',(max(a.width,b.width),a.height+b.height+64),'white')
+              draw=ImageDraw.Draw(canvas)
+              draw.text((8,8),f'PDF {n} bottom | last end {last[0]}:{last[1]} | known={n in known}',fill='black')
+              canvas.paste(a,(0,24))
+              draw.text((8,a.height+30),f'PDF {n+1} top | next end {first[0]}:{first[1]}',fill='black')
+              canvas.paste(b,(0,a.height+64))
+              folder=out/f'pages-{((n-2)//25)*25+2:03d}';folder.mkdir(exist_ok=True)
+              canvas.save(folder/f'{n:03d}-{n+1:03d}.jpg',quality=90)
+          assert len(rows)==520
+          report={'referenceSha256':'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080','status':'visual-review-required','boundaries':rows}
+          (out/'inventory.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps({'boundaries':len(rows),'known':sum(r['known'] for r in rows),'unclassified':sum(not r['known'] for r in rows),'knownNextEndMismatches':[r['from'] for r in rows if r.get('inventoryMatchesNextEnd') is False]}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shamarli-complete-boundary-audit
+          path: boundary-audit/
+          retention-days: 14
