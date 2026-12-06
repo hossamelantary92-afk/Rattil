@@ -1,4 +1,4 @@
-const CACHE='rattil-v714';
+const CACHE='rattil-v715';
 const PAGES='rattil-mushaf-e917d152-v1';
 const LIMIT=24;
 const CORE=['./','./index.html','./manifest.json','./icon.svg','./shamarly-page-map.json'];
