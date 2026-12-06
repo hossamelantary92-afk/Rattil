@@ -1,0 +1,272 @@
+{
+  "version": "V715",
+  "reader": "Wadih Al-Yamani",
+  "date": "2026-12-06",
+  "method": "User-reported manual page-turn tests in three batches; not independent audio or highlight verification",
+  "results": [
+    {
+      "surah": 4,
+      "ayah": 27,
+      "batch": 1,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 32,
+      "ayah": 20,
+      "batch": 1,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 41,
+      "ayah": 16,
+      "batch": 1,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 57,
+      "ayah": 12,
+      "batch": 1,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 72,
+      "ayah": 13,
+      "batch": 1,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 33,
+      "ayah": 27,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 33,
+      "ayah": 35,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 34,
+      "ayah": 33,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 36,
+      "ayah": 67,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 40,
+      "ayah": 67,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 47,
+      "ayah": 18,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 49,
+      "ayah": 11,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 57,
+      "ayah": 19,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 58,
+      "ayah": 9,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 59,
+      "ayah": 19,
+      "batch": 2,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 33,
+      "ayah": 51,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 34,
+      "ayah": 43,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 38,
+      "ayah": 79,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 43,
+      "ayah": 55,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 52,
+      "ayah": 37,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 53,
+      "ayah": 56,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 61,
+      "ayah": 10,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 65,
+      "ayah": 4,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 71,
+      "ayah": 7,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    },
+    {
+      "surah": 73,
+      "ayah": 19,
+      "batch": 3,
+      "pageTurn": "synchronized"
+    }
+  ],
+  "pendingAudio": [
+    {
+      "surah": 33,
+      "ayah": 19,
+      "from": 351,
+      "to": 352,
+      "word": "فإذا",
+      "wordIndex": 3,
+      "startMs": 415240,
+      "confidence": 0.643,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 34,
+      "ayah": 22,
+      "from": 360,
+      "to": 361,
+      "word": "ولا",
+      "wordIndex": 14,
+      "startMs": 476960,
+      "confidence": 0.506,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 35,
+      "ayah": 14,
+      "from": 365,
+      "to": 366,
+      "word": "مثل",
+      "wordIndex": 17,
+      "startMs": 405560,
+      "confidence": 0.694,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 35,
+      "ayah": 28,
+      "from": 366,
+      "to": 367,
+      "word": "إن",
+      "wordIndex": 14,
+      "startMs": 641080,
+      "confidence": 0.687,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 36,
+      "ayah": 15,
+      "from": 369,
+      "to": 370,
+      "word": "إلا",
+      "wordIndex": 14,
+      "startMs": 171320,
+      "confidence": 0.677,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 41,
+      "ayah": 47,
+      "from": 404,
+      "to": 405,
+      "word": "ما",
+      "wordIndex": 25,
+      "startMs": 985720,
+      "confidence": 0.67,
+      "hits": [
+        [
+          25,
+          985720,
+          986160,
+          0.67
+        ]
+      ],
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
+    },
+    {
+      "surah": 45,
+      "ayah": 5,
+      "from": 419,
+      "to": 420,
+      "word": "من",
+      "wordIndex": 9,
+      "startMs": 46000,
+      "confidence": 0.086,
+      "hits": [
+        [
+          9,
+          46000,
+          46400,
+          0.086
+        ],
+        [
+          9,
+          53880,
+          54280,
+          0.642
+        ]
+      ],
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    }
+  ],
+  "counts": {
+    "tested": 25,
+    "passed": 25,
+    "activeUntested": 60,
+    "pendingAudio": 7
+  }
+}
