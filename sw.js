@@ -1,8 +1,8 @@
-const CACHE='rattil-v716';
+const CACHE='rattil-v717';
 const PAGES='rattil-mushaf-e917d152-v1';
 const LIMIT=24;
 const CORE=['./','./index.html','./manifest.json','./icon.svg','./shamarly-page-map.json'];
-const OPTIONAL=['./pdfjs/pdf.min.mjs','./pdfjs/pdf.worker.min.mjs','./shamarly-ayah-coordinates.json'];
+const OPTIONAL=['./pdfjs/pdf.min.mjs','./pdfjs/pdf.worker.min.mjs','./shamarly-ayah-coordinates.json','./rattil-highlight-combined.json','./rattil-continuations-experimental.json','./rattil-first-fragments.txt','./rattil-nine-fragments.txt'];
 const allowed=new Set([...CORE,...OPTIONAL].map(x=>new URL(x,self.registration.scope).href));
 const manifest=new URL('./mushaf-pages/manifest.json',self.registration.scope).href;
 let trimQueue=Promise.resolve();
