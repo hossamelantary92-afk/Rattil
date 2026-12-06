@@ -1,4 +1,4 @@
-name: Shamarli next 30 continuation boundaries
+name: Shamarli final 30 continuation boundaries
 on:
   workflow_dispatch:
   push:
@@ -48,11 +48,11 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: shamarli-next-30-boundaries
+          name: shamarli-final-30-boundaries
           path: review/boundary-*.png
           retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
-          name: shamarli-next-30-inventory
+          name: shamarli-final-30-inventory
           path: review/inventory.json
           retention-days: 14
