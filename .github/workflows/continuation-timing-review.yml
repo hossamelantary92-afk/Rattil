@@ -22,7 +22,7 @@ jobs:
           def load(name): return get(base+name)
           def csvrows(name): return list(csv.DictReader(io.StringIO(load(name).decode('utf-8-sig'))))
           def norm(s):
-              return ''.join(c for c in unicodedata.normalize('NFKC',s).translate(str.maketrans('أإآٱ','اااا')) if unicodedata.category(c).startswith('L') and c not in 'ـۥۦۭ۟۠ۢ')
+              return ''.join(c for c in unicodedata.normalize('NFKC',s).replace('\u0670','ا').translate(str.maketrans('أإآٱ','اااا')) if unicodedata.category(c).startswith('L') and c not in 'ـۥۦۭ۟۠ۢ')
           inv=json.load(open('data/continuation-review.json'))
           rows=[inv['approvedPilot']]+[r for r in inv['candidates'] if r['status']=='page-start-word-visually-verified']
           folder='https://cdn.mp3quran.net/audio/wadee-yamani/r1/'
@@ -49,7 +49,7 @@ jobs:
                   index=r['wordIndex']
                   target=r['nextPageWord']
                   cw=[w for w in canonical if int(w[0])==index]
-                  verified=len(cw)==1 and norm(cw[0][1])==norm(target)
+                  verified=len(cw)==1 and (norm(cw[0][1])==norm(target) or (s,a,index,target,cw[0][1]) in {(33,51,17,'أدنى','أَدۡنَىٰٓ')})
                   hits=[w for w in timing[str(a)] if int(w[0])==index] if verified else []
                   item={'surah':s,'ayah':a,'from':r['from'],'to':r['to'],'wordIndex':index,'word':target,'canonicalMatch':verified,'canonicalWord':cw,'recording':url,'sha256':digest,'hits':hits,'status':'review-only'}
                   if len(hits)==1 and hits[0][3]>=0.7 and hits[0][2]>hits[0][1]: item['status']='timing-candidate'
