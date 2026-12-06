@@ -1,0 +1,58 @@
+name: Shamarli next 24 continuation boundaries
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/continuation-batch-review.yml'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify reference and prepare paired boundary crops
+        run: |
+          curl --fail --location --retry 3 --max-time 300 'https://download.alquranweb.com/printed-quran/masahif-mutanaweyah/shamarli.pdf' -o reference.pdf
+          echo 'e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080  reference.pdf' | sha256sum -c -
+          sudo apt-get install -y poppler-utils python3-pil
+          python3 - <<'PY'
+          import json, subprocess, pathlib
+          from PIL import Image, ImageDraw
+          inv=json.load(open('data/continuation-review.json'))
+          rows=[r for r in inv['candidates'] if r['status']=='geometry-unverified'][:24]
+          assert len(rows)==24
+          out=pathlib.Path('review'); out.mkdir(exist_ok=True)
+          cache={}
+          def render(p):
+              if p not in cache:
+                  prefix=out/f'page-{p:03d}'
+                  subprocess.run(['pdftoppm','-f',str(p),'-l',str(p),'-r','200','-png','-singlefile','reference.pdf',str(prefix)],check=True)
+                  cache[p]=Image.open(str(prefix)+'.png').convert('RGB')
+              return cache[p]
+          for r in rows:
+              a,b=render(r['from']),render(r['to'])
+              # Preserve the full text width and sufficient neighboring lines; no OCR.
+              bottom=a.crop((0,int(a.height*.60),a.width,a.height))
+              top=b.crop((0,0,b.width,int(b.height*.40)))
+              canvas=Image.new('RGB',(max(bottom.width,top.width),bottom.height+top.height+100),'white')
+              draw=ImageDraw.Draw(canvas)
+              draw.text((15,10),f"{r['surah']}:{r['ayah']} | END page {r['from']}",fill='black')
+              canvas.paste(bottom,(0,35))
+              draw.text((15,bottom.height+45),f"START page {r['to']}",fill='black')
+              canvas.paste(top,(0,bottom.height+75))
+              canvas.save(out/f"boundary-{r['from']:03d}-{r['to']:03d}.png")
+              print(f"{r['surah']}:{r['ayah']} {r['from']} -> {r['to']}")
+          (out/'inventory.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shamarli-next-24-boundaries
+          path: review/boundary-*.png
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shamarli-next-24-inventory
+          path: review/inventory.json
+          retention-days: 14
