@@ -128,12 +128,19 @@
       "from": 401,
       "to": 402,
       "word": "ولعذاب",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 14,
+      "startMs": 320880,
+      "confidence": 0.729,
+      "hits": [
+        [
+          14,
+          320880,
+          322240,
+          0.729
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 41,
@@ -141,12 +148,19 @@
       "from": 404,
       "to": 405,
       "word": "ما",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 25,
+      "startMs": 985720,
+      "confidence": 0.67,
+      "hits": [
+        [
+          25,
+          985720,
+          986160,
+          0.67
+        ]
+      ],
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 43,
@@ -154,12 +168,19 @@
       "from": 414,
       "to": 415,
       "word": "انتقمنا",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 3,
+      "startMs": 761080,
+      "confidence": 0.805,
+      "hits": [
+        [
+          3,
+          761080,
+          762960,
+          0.805
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 45,
@@ -193,12 +214,19 @@
       "from": 428,
       "to": 429,
       "word": "فأنى",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 11,
+      "startMs": 372200,
+      "confidence": 0.814,
+      "hits": [
+        [
+          11,
+          372200,
+          373840,
+          0.814
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 49,
@@ -206,12 +234,19 @@
       "from": 435,
       "to": 436,
       "word": "من",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 7,
+      "startMs": 259960,
+      "confidence": 0.999,
+      "hits": [
+        [
+          7,
+          259960,
+          260840,
+          0.999
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 52,
@@ -219,12 +254,19 @@
       "from": 443,
       "to": 444,
       "word": "أم",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+      "wordIndex": 5,
+      "startMs": 340880,
+      "confidence": 0.992,
+      "hits": [
+        [
+          5,
+          340880,
+          341320,
+          0.992
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 53,
@@ -232,12 +274,19 @@
       "from": 446,
       "to": 447,
       "word": "الأولى",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 5,
+      "startMs": 426280,
+      "confidence": 0.86,
+      "hits": [
+        [
+          5,
+          426280,
+          427880,
+          0.86
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 57,
@@ -245,12 +294,19 @@
       "from": 456,
       "to": 457,
       "word": "يسعى",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 5,
+      "startMs": 226400,
+      "confidence": 0.999,
+      "hits": [
+        [
+          5,
+          226400,
+          227280,
+          0.999
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 57,
@@ -258,12 +314,19 @@
       "from": 457,
       "to": 458,
       "word": "بآياتنا",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 17,
+      "startMs": 427920,
+      "confidence": 0.938,
+      "hits": [
+        [
+          17,
+          427920,
+          430480,
+          0.938
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 58,
@@ -271,12 +334,19 @@
       "from": 460,
       "to": 461,
       "word": "والتقوى",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 14,
+      "startMs": 318920,
+      "confidence": 0.713,
+      "hits": [
+        [
+          14,
+          318920,
+          321160,
+          0.713
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 59,
@@ -284,12 +354,19 @@
       "from": 464,
       "to": 465,
       "word": "أولئك",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 8,
+      "startMs": 526120,
+      "confidence": 0.881,
+      "hits": [
+        [
+          8,
+          526120,
+          529360,
+          0.881
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 61,
@@ -297,12 +374,19 @@
       "from": 468,
       "to": 469,
       "word": "آمنوا",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 3,
+      "startMs": 154080,
+      "confidence": 0.872,
+      "hits": [
+        [
+          3,
+          154080,
+          155160,
+          0.872
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 72,
@@ -310,12 +394,19 @@
       "from": 488,
       "to": 489,
       "word": "آمنا",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 5,
+      "startMs": 164960,
+      "confidence": 0.825,
+      "hits": [
+        [
+          5,
+          164960,
+          166880,
+          0.825
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     },
     {
       "surah": 73,
@@ -323,12 +414,19 @@
       "from": 490,
       "to": 491,
       "word": "إلى",
-      "wordIndex": null,
-      "startMs": null,
-      "confidence": null,
-      "hits": [],
-      "reason": "hold-context-recheck",
-      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669025687"
+      "wordIndex": 7,
+      "startMs": 174800,
+      "confidence": 0.788,
+      "hits": [
+        [
+          7,
+          174800,
+          175480,
+          0.788
+        ]
+      ],
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47669375768"
     }
   ]
 }
