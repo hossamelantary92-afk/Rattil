@@ -133,10 +133,11 @@
       ],
       "status": "page-start-word-visually-verified",
       "nextPageWord": "أدنى",
-      "wordIndex": 16,
+      "wordIndex": 17,
       "timing": null,
       "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
-      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks",
+      "indexCorrection": "Canonical Hafs word list: 17 أدنى, 16 ذلك"
     },
     {
       "surah": 33,
@@ -177,10 +178,11 @@
       ],
       "status": "page-start-word-visually-verified",
       "nextPageWord": "وكان",
-      "wordIndex": 12,
+      "wordIndex": 13,
       "timing": null,
       "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
-      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks",
+      "indexCorrection": "Canonical Hafs word list: 13 وكان, 12 قالوا"
     },
     {
       "surah": 34,
