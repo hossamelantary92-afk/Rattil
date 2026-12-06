@@ -31,10 +31,12 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "فسقوا",
+      "wordIndex": 3,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -51,10 +53,12 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "فإذا",
+      "wordIndex": 3,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -71,10 +75,12 @@
           754
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "أرضهم",
+      "wordIndex": 2,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -97,10 +103,12 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "والصابرين",
+      "wordIndex": 10,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -123,10 +131,12 @@
           757
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "أدنى",
+      "wordIndex": 16,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -143,10 +153,12 @@
           746
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "ورسوله",
+      "wordIndex": 5,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 33,
@@ -163,10 +175,12 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
-      "wordIndex": null,
-      "timing": null
+      "status": "page-start-word-visually-verified",
+      "nextPageWord": "وكان",
+      "wordIndex": 12,
+      "timing": null,
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
     },
     {
       "surah": 34,
