@@ -17,12 +17,13 @@ const records=new Map([...html.matchAll(/url:'([^']+)',key:'(\d+:\d+)',from:(\d+
 function classify(b,t){
   const issues=[];
   if(!t)return {state:'missing-timing',issues:['no alignment data']};
-  if(t.from!==b.from||t.to!==b.to||t.wordIndex!==b.wordIndex)issues.push('boundary mismatch');
+  const index=b.wordIndex??(b.nextPageWord===t.word&&t.contextMatches?.length===1&&t.contextMatches[0]===t.wordIndex&&t.canonicalMatch===true?t.wordIndex:null);
+  if(t.from!==b.from||t.to!==b.to||t.wordIndex!==index||!Number.isInteger(index))issues.push('boundary mismatch');
   if(t.canonicalMatch!==true)issues.push('canonical word not matched');
   if(!/^[a-f0-9]{64}$/.test(t.sha256||''))issues.push('recording checksum missing');
   const expected='https://cdn.mp3quran.net/audio/wadee-yamani/r1/'+String(b.surah).padStart(3,'0')+'.mp3';
   if(t.recording!==expected)issues.push('recording mismatch');
-  const hits=(t.hits||[]).filter(h=>h[0]===b.wordIndex&&Number.isFinite(h[1])&&Number.isFinite(h[2])&&h[1]>=0&&h[2]>h[1]&&Number.isFinite(h[3])&&h[3]>=0&&h[3]<=1).sort((a,b)=>a[1]-b[1]);
+  const hits=(t.hits||[]).filter(h=>h[0]===index&&Number.isFinite(h[1])&&Number.isFinite(h[2])&&h[1]>=0&&h[2]>h[1]&&Number.isFinite(h[3])&&h[3]>=0&&h[3]<=1).sort((a,b)=>a[1]-b[1]);
   if(!hits.length)return {state:'missing-timing',issues:[...issues,'no valid first hit']};
   const first=hits[0],live=records.get(key(b));
   if(live&&(live.url!==t.recording||live.from!==b.from||live.to!==b.to||live.ms!==first[1]))issues.push('runtime record differs');
@@ -31,6 +32,6 @@ function classify(b,t){
   if(first[3]<0.70&&!observed)issues.push('first confidence below provisional threshold');
   return {state:issues.length?'exception':observed?'user-tested':'candidate',firstMs:first[1],confidence:first[3],occurrences:hits.length,issues};
 }
-const rows=boundaries.map(b=>({surah:b.surah,ayah:b.ayah,from:b.from,to:b.to,wordIndex:b.wordIndex,word:b.nextPageWord,...classify(b,timings.get(key(b)))}));
+const rows=boundaries.map(b=>({surah:b.surah,ayah:b.ayah,from:b.from,to:b.to,wordIndex:b.wordIndex??timings.get(key(b))?.wordIndex,word:b.nextPageWord,...classify(b,timings.get(key(b)))}));
 const counts={};for(const r of rows)counts[r.state]=(counts[r.state]||0)+1;
 console.log(JSON.stringify({scope:'known boundaries only; not complete mushaf',policy:'first hit, never substitute a later repeat; threshold 0.70 is a provisional review filter, not accuracy guarantee',counts,rows},null,2));
