@@ -281,7 +281,14 @@
       "timing": null,
       "previousPageLastWord": "الذين",
       "nextPageContext": "استكبروا بل مكر",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 5,
+        "previous": "لِلَّذِينَ",
+        "following": "ٱسۡتَكۡبَرُواْ بَلۡ مَكۡرُ",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 34,
@@ -304,7 +311,14 @@
       "timing": null,
       "previousPageLastWord": "تتلى",
       "nextPageContext": "عليهم آياتنا",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 3,
+        "previous": "تُتۡلَىٰ",
+        "following": "عَلَيۡهِمۡ ءَايَٰتُنَا",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 35,
@@ -391,7 +405,14 @@
       "timing": null,
       "previousPageLastWord": "العلماء",
       "nextPageContext": "إن الله عزيز",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 14,
+        "previous": "ٱلۡعُلَمَٰٓؤُاْۗ",
+        "following": "إِنَّ ٱللَّهَ عَزِيزٌ",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 36,
@@ -460,7 +481,14 @@
       "timing": null,
       "previousPageLastWord": "على",
       "nextPageContext": "مكانتهم فما",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 5,
+        "previous": "عَلَىٰ",
+        "following": "مَكَانَتِهِمۡ فَمَا",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 37,
@@ -581,7 +609,14 @@
       "timing": null,
       "previousPageLastWord": "فأنظرني",
       "nextPageContext": "إلى يوم يبعثون",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 4,
+        "previous": "فَأَنظِرۡنِيٓ",
+        "following": "إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 39,
@@ -795,7 +830,14 @@
       "timing": null,
       "previousPageLastWord": "يتوفى",
       "nextPageContext": "من قبل ولتبلغوا",
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47665918859",
+      "canonicalContext": {
+        "expectedIndex": 24,
+        "previous": "يُتَوَفَّىٰ",
+        "following": "مِن قَبۡلُۖ وَلِتَبۡلُغُوٓاْ",
+        "source": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935",
+        "status": "canonical-context-candidate-not-new-visual-approval"
+      }
     },
     {
       "surah": 41,
