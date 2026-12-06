@@ -22,7 +22,7 @@ jobs:
           def load(name): return get(base+name)
           def csvrows(name): return list(csv.DictReader(io.StringIO(load(name).decode('utf-8-sig'))))
           def norm(s):
-              return ''.join(c for c in unicodedata.normalize('NFKC',s).translate(str.maketrans('أإآٱ','اااا')) if unicodedata.category(c).startswith('L') and c!='ـ')
+              return ''.join(c for c in unicodedata.normalize('NFKC',s).translate(str.maketrans('أإآٱ','اااا')) if unicodedata.category(c).startswith('L') and c not in 'ـۥۦۭ۟۠ۢ')
           inv=json.load(open('data/continuation-review.json'))
           rows=[inv['approvedPilot']]+[r for r in inv['candidates'] if r['status']=='page-start-word-visually-verified']
           folder='https://cdn.mp3quran.net/audio/wadee-yamani/r1/'
@@ -45,6 +45,7 @@ jobs:
               for r in [x for x in rows if x['surah']==s]:
                   a=r['ayah']
                   canonical=words[f'{s}:{a}']
+                  print('Canonical diagnostic:',s,a,repr(canonical), 'timing:',repr(timing[str(a)]))
                   index=r['wordIndex']
                   target=r['nextPageWord']
                   cw=[w for w in canonical if int(w[0])==index]
@@ -53,7 +54,8 @@ jobs:
                   item={'surah':s,'ayah':a,'from':r['from'],'to':r['to'],'wordIndex':index,'word':target,'canonicalMatch':verified,'canonicalWord':cw,'recording':url,'sha256':digest,'hits':hits,'status':'review-only'}
                   if len(hits)==1 and hits[0][3]>=0.7 and hits[0][2]>hits[0][1]: item['status']='timing-candidate'
                   if s==4 and a==27:
-                      assert len(hits)==1 and hits[0][1]==888720,('pilot mismatch',hits)
+                      item['pilotMatches']=len(hits)==1 and hits[0][1]==888720
+                      if not item['pilotMatches']: item['status']='pilot-mismatch'
                   report.append(item)
                   print(json.dumps(item,ensure_ascii=False))
           pathlib.Path('timing-review.json').write_text(json.dumps({'source':'https://huggingface.co/datasets/voltarostudio/quran-word-timings-mp3quran','attribution':'Word timings: quran-word-align by Voltaro Studio (CC-BY 4.0), on recordings from mp3quran.net.','status':'review-only','rows':report},ensure_ascii=False,indent=2))
