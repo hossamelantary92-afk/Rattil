@@ -104,11 +104,12 @@
         ]
       ],
       "status": "page-start-word-visually-verified",
-      "nextPageWord": "والصابرين",
-      "wordIndex": 10,
+      "nextPageWord": "والصابرات",
+      "wordIndex": 11,
       "timing": null,
-      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47663668717",
-      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks"
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47664598299",
+      "wordIndexConvention": "1-based lexical words, excluding standalone Quranic pause marks",
+      "indexCorrection": "Both-page visual inspection: page 353 ends with والصابرين; page 354 begins with والصابرات (word 11)."
     },
     {
       "surah": 33,
