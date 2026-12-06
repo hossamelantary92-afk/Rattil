@@ -1,0 +1,2032 @@
+{
+  "edition": "shamarli",
+  "sourceSha256": "e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080",
+  "mapSourceSha256": "c051b3314bf056ea2524943364c9e7bf10e1547900e0edef5d7419ea9147a40a",
+  "status": "review-only",
+  "description": "Structurally validated candidates from experimental continuation rectangles, not a complete inventory or visual verification. Never consume as production timings until page text and recording alignment are verified.",
+  "approvedPilot": {
+    "surah": 4,
+    "ayah": 27,
+    "from": 68,
+    "to": 69,
+    "wordIndex": 9,
+    "nextPageWord": "الشهوات",
+    "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/004.mp3",
+    "at": 888.72,
+    "seekStart": 880.9
+  },
+  "candidates": [
+    {
+      "surah": 32,
+      "ayah": 20,
+      "from": 348,
+      "to": 349,
+      "ordinal": 12,
+      "globalId": 3523,
+      "rects": [
+        [
+          87,
+          178,
+          711,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 19,
+      "from": 351,
+      "to": 352,
+      "ordinal": 10,
+      "globalId": 3552,
+      "rects": [
+        [
+          88,
+          181,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 27,
+      "from": 352,
+      "to": 353,
+      "ordinal": 8,
+      "globalId": 3560,
+      "rects": [
+        [
+          89,
+          149,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 35,
+      "from": 353,
+      "to": 354,
+      "ordinal": 8,
+      "globalId": 3568,
+      "rects": [
+        [
+          90,
+          400,
+          663,
+          708
+        ],
+        [
+          91,
+          512,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 51,
+      "from": 355,
+      "to": 356,
+      "ordinal": 8,
+      "globalId": 3584,
+      "rects": [
+        [
+          92,
+          223,
+          667,
+          712
+        ],
+        [
+          91,
+          518,
+          712,
+          757
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 57,
+      "from": 356,
+      "to": 357,
+      "ordinal": 6,
+      "globalId": 3590,
+      "rects": [
+        [
+          94,
+          227,
+          702,
+          746
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 33,
+      "ayah": 69,
+      "from": 357,
+      "to": 358,
+      "ordinal": 12,
+      "globalId": 3602,
+      "rects": [
+        [
+          90,
+          517,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 34,
+      "ayah": 3,
+      "from": 358,
+      "to": 359,
+      "ordinal": 7,
+      "globalId": 3609,
+      "rects": [
+        [
+          91,
+          515,
+          665,
+          709
+        ],
+        [
+          91,
+          516,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 34,
+      "ayah": 13,
+      "from": 359,
+      "to": 360,
+      "ordinal": 10,
+      "globalId": 3619,
+      "rects": [
+        [
+          92,
+          401,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 34,
+      "ayah": 22,
+      "from": 360,
+      "to": 361,
+      "ordinal": 9,
+      "globalId": 3628,
+      "rects": [
+        [
+          93,
+          510,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 34,
+      "ayah": 33,
+      "from": 361,
+      "to": 362,
+      "ordinal": 11,
+      "globalId": 3639,
+      "rects": [
+        [
+          93,
+          289,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 34,
+      "ayah": 43,
+      "from": 362,
+      "to": 363,
+      "ordinal": 10,
+      "globalId": 3649,
+      "rects": [
+        [
+          90,
+          154,
+          707,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 35,
+      "ayah": 8,
+      "from": 364,
+      "to": 365,
+      "ordinal": 7,
+      "globalId": 3668,
+      "rects": [
+        [
+          89,
+          185,
+          659,
+          703
+        ],
+        [
+          89,
+          512,
+          703,
+          748
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 35,
+      "ayah": 14,
+      "from": 365,
+      "to": 366,
+      "ordinal": 6,
+      "globalId": 3674,
+      "rects": [
+        [
+          87,
+          353,
+          662,
+          706
+        ],
+        [
+          90,
+          514,
+          706,
+          750
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 35,
+      "ayah": 28,
+      "from": 366,
+      "to": 367,
+      "ordinal": 14,
+      "globalId": 3688,
+      "rects": [
+        [
+          89,
+          214,
+          663,
+          707
+        ],
+        [
+          89,
+          514,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 36,
+      "ayah": 15,
+      "from": 369,
+      "to": 370,
+      "ordinal": 14,
+      "globalId": 3720,
+      "rects": [
+        [
+          93,
+          513,
+          706,
+          750
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 36,
+      "ayah": 49,
+      "from": 371,
+      "to": 372,
+      "ordinal": 15,
+      "globalId": 3754,
+      "rects": [
+        [
+          93,
+          271,
+          705,
+          749
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 36,
+      "ayah": 67,
+      "from": 372,
+      "to": 373,
+      "ordinal": 18,
+      "globalId": 3772,
+      "rects": [
+        [
+          96,
+          270,
+          703,
+          747
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 37,
+      "ayah": 22,
+      "from": 374,
+      "to": 375,
+      "ordinal": 21,
+      "globalId": 3810,
+      "rects": [
+        [
+          88,
+          187,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 37,
+      "ayah": 141,
+      "from": 378,
+      "to": 379,
+      "ordinal": 31,
+      "globalId": 3929,
+      "rects": [
+        [
+          93,
+          138,
+          710,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 38,
+      "ayah": 9,
+      "from": 380,
+      "to": 381,
+      "ordinal": 19,
+      "globalId": 3979,
+      "rects": [
+        [
+          90,
+          180,
+          702,
+          746
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 38,
+      "ayah": 24,
+      "from": 381,
+      "to": 382,
+      "ordinal": 15,
+      "globalId": 3994,
+      "rects": [
+        [
+          91,
+          367,
+          664,
+          709
+        ],
+        [
+          92,
+          519,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 38,
+      "ayah": 79,
+      "from": 384,
+      "to": 385,
+      "ordinal": 20,
+      "globalId": 4049,
+      "rects": [
+        [
+          93,
+          215,
+          704,
+          748
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 39,
+      "ayah": 5,
+      "from": 385,
+      "to": 386,
+      "ordinal": 14,
+      "globalId": 4063,
+      "rects": [
+        [
+          90,
+          284,
+          663,
+          708
+        ],
+        [
+          89,
+          513,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 39,
+      "ayah": 23,
+      "from": 387,
+      "to": 388,
+      "ordinal": 10,
+      "globalId": 4081,
+      "rects": [
+        [
+          93,
+          203,
+          660,
+          704
+        ],
+        [
+          92,
+          514,
+          704,
+          748
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 39,
+      "ayah": 46,
+      "from": 389,
+      "to": 390,
+      "ordinal": 9,
+      "globalId": 4104,
+      "rects": [
+        [
+          92,
+          187,
+          665,
+          709
+        ],
+        [
+          91,
+          516,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 40,
+      "ayah": 13,
+      "from": 393,
+      "to": 394,
+      "ordinal": 9,
+      "globalId": 4146,
+      "rects": [
+        [
+          92,
+          291,
+          711,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 40,
+      "ayah": 25,
+      "from": 394,
+      "to": 395,
+      "ordinal": 12,
+      "globalId": 4158,
+      "rects": [
+        [
+          91,
+          274,
+          711,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 40,
+      "ayah": 34,
+      "from": 395,
+      "to": 396,
+      "ordinal": 9,
+      "globalId": 4167,
+      "rects": [
+        [
+          88,
+          167,
+          662,
+          706
+        ],
+        [
+          90,
+          509,
+          706,
+          750
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 40,
+      "ayah": 57,
+      "from": 397,
+      "to": 398,
+      "ordinal": 12,
+      "globalId": 4190,
+      "rects": [
+        [
+          91,
+          308,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 40,
+      "ayah": 67,
+      "from": 398,
+      "to": 399,
+      "ordinal": 10,
+      "globalId": 4200,
+      "rects": [
+        [
+          91,
+          490,
+          664,
+          709
+        ],
+        [
+          94,
+          514,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 41,
+      "ayah": 6,
+      "from": 400,
+      "to": 401,
+      "ordinal": 10,
+      "globalId": 4224,
+      "rects": [
+        [
+          91,
+          178,
+          658,
+          702
+        ],
+        [
+          93,
+          511,
+          702,
+          746
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 41,
+      "ayah": 16,
+      "from": 401,
+      "to": 402,
+      "ordinal": 10,
+      "globalId": 4234,
+      "rects": [
+        [
+          87,
+          228,
+          664,
+          709
+        ],
+        [
+          86,
+          514,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 41,
+      "ayah": 39,
+      "from": 403,
+      "to": 404,
+      "ordinal": 11,
+      "globalId": 4257,
+      "rects": [
+        [
+          92,
+          202,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 41,
+      "ayah": 47,
+      "from": 404,
+      "to": 405,
+      "ordinal": 8,
+      "globalId": 4265,
+      "rects": [
+        [
+          91,
+          169,
+          621,
+          666
+        ],
+        [
+          89,
+          515,
+          666,
+          711
+        ],
+        [
+          89,
+          515,
+          711,
+          756
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 42,
+      "ayah": 3,
+      "from": 405,
+      "to": 406,
+      "ordinal": 10,
+      "globalId": 4275,
+      "rects": [
+        [
+          89,
+          397,
+          705,
+          750
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 42,
+      "ayah": 13,
+      "from": 406,
+      "to": 407,
+      "ordinal": 10,
+      "globalId": 4285,
+      "rects": [
+        [
+          87,
+          454,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 42,
+      "ayah": 20,
+      "from": 407,
+      "to": 408,
+      "ordinal": 7,
+      "globalId": 4292,
+      "rects": [
+        [
+          88,
+          513,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 42,
+      "ayah": 42,
+      "from": 409,
+      "to": 410,
+      "ordinal": 13,
+      "globalId": 4314,
+      "rects": [
+        [
+          88,
+          410,
+          705,
+          749
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 42,
+      "ayah": 51,
+      "from": 410,
+      "to": 411,
+      "ordinal": 9,
+      "globalId": 4323,
+      "rects": [
+        [
+          87,
+          298,
+          663,
+          708
+        ],
+        [
+          87,
+          515,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 43,
+      "ayah": 25,
+      "from": 412,
+      "to": 413,
+      "ordinal": 13,
+      "globalId": 4350,
+      "rects": [
+        [
+          87,
+          325,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 43,
+      "ayah": 39,
+      "from": 413,
+      "to": 414,
+      "ordinal": 14,
+      "globalId": 4364,
+      "rects": [
+        [
+          89,
+          350,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 43,
+      "ayah": 55,
+      "from": 414,
+      "to": 415,
+      "ordinal": 16,
+      "globalId": 4380,
+      "rects": [
+        [
+          89,
+          172,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 43,
+      "ayah": 71,
+      "from": 415,
+      "to": 416,
+      "ordinal": 16,
+      "globalId": 4396,
+      "rects": [
+        [
+          89,
+          512,
+          707,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 44,
+      "ayah": 20,
+      "from": 417,
+      "to": 418,
+      "ordinal": 19,
+      "globalId": 4434,
+      "rects": [
+        [
+          92,
+          201,
+          706,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 45,
+      "ayah": 5,
+      "from": 419,
+      "to": 420,
+      "ordinal": 19,
+      "globalId": 4478,
+      "rects": [
+        [
+          90,
+          401,
+          706,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 45,
+      "ayah": 17,
+      "from": 420,
+      "to": 421,
+      "ordinal": 12,
+      "globalId": 4490,
+      "rects": [
+        [
+          87,
+          265,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 45,
+      "ayah": 27,
+      "from": 421,
+      "to": 422,
+      "ordinal": 10,
+      "globalId": 4500,
+      "rects": [
+        [
+          89,
+          286,
+          712,
+          757
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 46,
+      "ayah": 18,
+      "from": 424,
+      "to": 425,
+      "ordinal": 7,
+      "globalId": 4528,
+      "rects": [
+        [
+          90,
+          513,
+          705,
+          750
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 47,
+      "ayah": 10,
+      "from": 427,
+      "to": 428,
+      "ordinal": 9,
+      "globalId": 4555,
+      "rects": [
+        [
+          88,
+          272,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 47,
+      "ayah": 18,
+      "from": 428,
+      "to": 429,
+      "ordinal": 8,
+      "globalId": 4563,
+      "rects": [
+        [
+          88,
+          512,
+          706,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 48,
+      "ayah": 2,
+      "from": 430,
+      "to": 431,
+      "ordinal": 9,
+      "globalId": 4585,
+      "rects": [
+        [
+          87,
+          344,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 48,
+      "ayah": 11,
+      "from": 431,
+      "to": 432,
+      "ordinal": 9,
+      "globalId": 4594,
+      "rects": [
+        [
+          89,
+          409,
+          662,
+          707
+        ],
+        [
+          89,
+          512,
+          707,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 48,
+      "ayah": 18,
+      "from": 432,
+      "to": 433,
+      "ordinal": 7,
+      "globalId": 4601,
+      "rects": [
+        [
+          91,
+          195,
+          663,
+          708
+        ],
+        [
+          92,
+          513,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 49,
+      "ayah": 2,
+      "from": 434,
+      "to": 435,
+      "ordinal": 4,
+      "globalId": 4614,
+      "rects": [
+        [
+          91,
+          365,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 49,
+      "ayah": 11,
+      "from": 435,
+      "to": 436,
+      "ordinal": 9,
+      "globalId": 4623,
+      "rects": [
+        [
+          89,
+          301,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 49,
+      "ayah": 17,
+      "from": 436,
+      "to": 437,
+      "ordinal": 6,
+      "globalId": 4629,
+      "rects": [
+        [
+          91,
+          239,
+          663,
+          707
+        ],
+        [
+          91,
+          514,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 50,
+      "ayah": 14,
+      "from": 437,
+      "to": 438,
+      "ordinal": 15,
+      "globalId": 4644,
+      "rects": [
+        [
+          89,
+          206,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 51,
+      "ayah": 54,
+      "from": 441,
+      "to": 442,
+      "ordinal": 21,
+      "globalId": 4729,
+      "rects": [
+        [
+          87,
+          159,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 52,
+      "ayah": 37,
+      "from": 443,
+      "to": 444,
+      "ordinal": 20,
+      "globalId": 4772,
+      "rects": [
+        [
+          90,
+          231,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 53,
+      "ayah": 30,
+      "from": 445,
+      "to": 446,
+      "ordinal": 24,
+      "globalId": 4814,
+      "rects": [
+        [
+          89,
+          345,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 53,
+      "ayah": 56,
+      "from": 446,
+      "to": 447,
+      "ordinal": 26,
+      "globalId": 4840,
+      "rects": [
+        [
+          88,
+          224,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 54,
+      "ayah": 37,
+      "from": 448,
+      "to": 449,
+      "ordinal": 23,
+      "globalId": 4883,
+      "rects": [
+        [
+          89,
+          266,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 55,
+      "ayah": 33,
+      "from": 450,
+      "to": 451,
+      "ordinal": 28,
+      "globalId": 4934,
+      "rects": [
+        [
+          88,
+          144,
+          663,
+          708
+        ],
+        [
+          88,
+          517,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 56,
+      "ayah": 47,
+      "from": 453,
+      "to": 454,
+      "ordinal": 38,
+      "globalId": 5026,
+      "rects": [
+        [
+          89,
+          193,
+          709,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 57,
+      "ayah": 12,
+      "from": 456,
+      "to": 457,
+      "ordinal": 9,
+      "globalId": 5087,
+      "rects": [
+        [
+          86,
+          252,
+          711,
+          756
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 57,
+      "ayah": 19,
+      "from": 457,
+      "to": 458,
+      "ordinal": 7,
+      "globalId": 5094,
+      "rects": [
+        [
+          89,
+          393,
+          666,
+          711
+        ],
+        [
+          89,
+          514,
+          711,
+          756
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 57,
+      "ayah": 26,
+      "from": 458,
+      "to": 459,
+      "ordinal": 7,
+      "globalId": 5101,
+      "rects": [
+        [
+          89,
+          216,
+          663,
+          708
+        ],
+        [
+          88,
+          512,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 58,
+      "ayah": 3,
+      "from": 459,
+      "to": 460,
+      "ordinal": 6,
+      "globalId": 5107,
+      "rects": [
+        [
+          90,
+          271,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 58,
+      "ayah": 9,
+      "from": 460,
+      "to": 461,
+      "ordinal": 6,
+      "globalId": 5113,
+      "rects": [
+        [
+          86,
+          258,
+          663,
+          708
+        ],
+        [
+          88,
+          513,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 59,
+      "ayah": 2,
+      "from": 462,
+      "to": 463,
+      "ordinal": 5,
+      "globalId": 5128,
+      "rects": [
+        [
+          89,
+          148,
+          573,
+          618
+        ],
+        [
+          88,
+          511,
+          618,
+          663
+        ],
+        [
+          89,
+          512,
+          663,
+          707
+        ],
+        [
+          87,
+          512,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 59,
+      "ayah": 10,
+      "from": 463,
+      "to": 464,
+      "ordinal": 8,
+      "globalId": 5136,
+      "rects": [
+        [
+          88,
+          228,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 59,
+      "ayah": 19,
+      "from": 464,
+      "to": 465,
+      "ordinal": 9,
+      "globalId": 5145,
+      "rects": [
+        [
+          90,
+          380,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 60,
+      "ayah": 1,
+      "from": 465,
+      "to": 466,
+      "ordinal": 6,
+      "globalId": 5151,
+      "rects": [
+        [
+          91,
+          517,
+          574,
+          619
+        ],
+        [
+          91,
+          515,
+          619,
+          664
+        ],
+        [
+          89,
+          515,
+          664,
+          709
+        ],
+        [
+          89,
+          516,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 60,
+      "ayah": 9,
+      "from": 466,
+      "to": 467,
+      "ordinal": 8,
+      "globalId": 5159,
+      "rects": [
+        [
+          90,
+          384,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 61,
+      "ayah": 10,
+      "from": 468,
+      "to": 469,
+      "ordinal": 9,
+      "globalId": 5173,
+      "rects": [
+        [
+          90,
+          176,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 63,
+      "ayah": 9,
+      "from": 471,
+      "to": 472,
+      "ordinal": 8,
+      "globalId": 5197,
+      "rects": [
+        [
+          89,
+          427,
+          707,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 64,
+      "ayah": 17,
+      "from": 473,
+      "to": 474,
+      "ordinal": 10,
+      "globalId": 5216,
+      "rects": [
+        [
+          90,
+          225,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 65,
+      "ayah": 4,
+      "from": 474,
+      "to": 475,
+      "ordinal": 5,
+      "globalId": 5221,
+      "rects": [
+        [
+          91,
+          253,
+          663,
+          708
+        ],
+        [
+          90,
+          514,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 65,
+      "ayah": 12,
+      "from": 475,
+      "to": 476,
+      "ordinal": 8,
+      "globalId": 5229,
+      "rects": [
+        [
+          87,
+          145,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 66,
+      "ayah": 6,
+      "from": 476,
+      "to": 477,
+      "ordinal": 6,
+      "globalId": 5235,
+      "rects": [
+        [
+          91,
+          515,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 67,
+      "ayah": 12,
+      "from": 478,
+      "to": 479,
+      "ordinal": 11,
+      "globalId": 5253,
+      "rects": [
+        [
+          90,
+          146,
+          706,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 67,
+      "ayah": 26,
+      "from": 479,
+      "to": 480,
+      "ordinal": 14,
+      "globalId": 5267,
+      "rects": [
+        [
+          89,
+          323,
+          709,
+          754
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 68,
+      "ayah": 41,
+      "from": 481,
+      "to": 482,
+      "ordinal": 25,
+      "globalId": 5312,
+      "rects": [
+        [
+          91,
+          205,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 69,
+      "ayah": 6,
+      "from": 482,
+      "to": 483,
+      "ordinal": 17,
+      "globalId": 5329,
+      "rects": [
+        [
+          88,
+          236,
+          708,
+          752
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 70,
+      "ayah": 4,
+      "from": 484,
+      "to": 485,
+      "ordinal": 25,
+      "globalId": 5379,
+      "rects": [
+        [
+          87,
+          411,
+          704,
+          748
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 71,
+      "ayah": 7,
+      "from": 486,
+      "to": 487,
+      "ordinal": 14,
+      "globalId": 5426,
+      "rects": [
+        [
+          89,
+          165,
+          664,
+          708
+        ],
+        [
+          88,
+          513,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 71,
+      "ayah": 28,
+      "from": 487,
+      "to": 488,
+      "ordinal": 21,
+      "globalId": 5447,
+      "rects": [
+        [
+          89,
+          340,
+          707,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 72,
+      "ayah": 13,
+      "from": 488,
+      "to": 489,
+      "ordinal": 13,
+      "globalId": 5460,
+      "rects": [
+        [
+          87,
+          235,
+          708,
+          753
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 73,
+      "ayah": 19,
+      "from": 490,
+      "to": 491,
+      "ordinal": 18,
+      "globalId": 5494,
+      "rects": [
+        [
+          88,
+          295,
+          706,
+          751
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    },
+    {
+      "surah": 75,
+      "ayah": 12,
+      "from": 493,
+      "to": 494,
+      "ordinal": 25,
+      "globalId": 5563,
+      "rects": [
+        [
+          89,
+          145,
+          710,
+          755
+        ]
+      ],
+      "status": "geometry-unverified",
+      "nextPageWord": null,
+      "wordIndex": null,
+      "timing": null
+    }
+  ]
+}
