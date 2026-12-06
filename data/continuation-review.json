@@ -1592,10 +1592,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "الأولى",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "النذر",
+      "nextPageContext": "الأولى",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 54,
@@ -1612,10 +1615,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "فطمسنا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "ضيفه",
+      "nextPageContext": "فطمسنا أعينهم فذوقوا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 55,
@@ -1638,10 +1644,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "والأرض",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "السماوات",
+      "nextPageContext": "والأرض فانفذوا لا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 56,
@@ -1658,10 +1667,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "أئذا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "يقولون",
+      "nextPageContext": "أئذا متنا وكنا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 57,
@@ -1678,10 +1690,13 @@
           756
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "يسعى",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "والمؤمنات",
+      "nextPageContext": "يسعى نورهم بين",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 57,
@@ -1704,10 +1719,13 @@
           756
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "بآياتنا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "وكذبوا",
+      "nextPageContext": "بآياتنا أولئك أصحاب",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 57,
@@ -1730,10 +1748,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "منهم",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "وكثير",
+      "nextPageContext": "منهم فاسقون",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 58,
@@ -1750,10 +1771,13 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "ثم",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "نسائهم",
+      "nextPageContext": "ثم يعودون لما",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 58,
@@ -1776,10 +1800,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "والتقوى",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "بالبر",
+      "nextPageContext": "والتقوى واتقوا الله",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 59,
@@ -1814,10 +1841,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "وأيدي",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "بأيديهم",
+      "nextPageContext": "وأيدي المؤمنين فاعتبروا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 59,
@@ -1834,10 +1864,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "يقولون",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "بعدهم",
+      "nextPageContext": "يقولون ربنا اغفر",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 59,
@@ -1854,10 +1887,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "أولئك",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "أنفسهم",
+      "nextPageContext": "أولئك هم الفاسقون",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 60,
@@ -1892,10 +1928,13 @@
           754
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "ومن",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "أعلنتم",
+      "nextPageContext": "ومن يفعله منكم",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 60,
@@ -1912,10 +1951,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "وأخرجوكم",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الدين",
+      "nextPageContext": "وأخرجوكم من دياركم",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 61,
@@ -1932,10 +1974,13 @@
           754
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "آمنوا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الذين",
+      "nextPageContext": "آمنوا هل أدلكم",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 63,
@@ -1952,10 +1997,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "عن",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "أولادكم",
+      "nextPageContext": "عن ذكر الله",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 64,
@@ -1972,10 +2020,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "حسنا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "قرضا",
+      "nextPageContext": "حسنا يضاعفه لكم",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 65,
@@ -1998,10 +2049,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "الأحمال",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "وأولات",
+      "nextPageContext": "الأحمال أجلهن أن",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 65,
@@ -2018,10 +2072,13 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "خلق",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الذي",
+      "nextPageContext": "خلق سبع سماوات",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 66,
@@ -2038,10 +2095,13 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "والحجارة",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الناس",
+      "nextPageContext": "والحجارة عليها ملائكة",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 67,
@@ -2058,10 +2118,13 @@
           751
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "يخشون",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الذين",
+      "nextPageContext": "يخشون ربهم بالغيب",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 67,
@@ -2078,10 +2141,13 @@
           754
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "نذير",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "أنا",
+      "nextPageContext": "نذير مبين",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 68,
@@ -2098,10 +2164,13 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "فليأتوا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "شركاء",
+      "nextPageContext": "فليأتوا بشركائهم إن",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 69,
@@ -2118,10 +2187,13 @@
           752
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "بريح",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "فأهلكوا",
+      "nextPageContext": "بريح صرصر عاتية",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 70,
@@ -2138,10 +2210,13 @@
           748
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "خمسين",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "مقداره",
+      "nextPageContext": "خمسين ألف سنة",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 71,
@@ -2164,10 +2239,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "وأصروا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "ثيابهم",
+      "nextPageContext": "وأصروا واستكبروا استكبارا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 71,
@@ -2184,10 +2262,13 @@
           751
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "مؤمنا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "بيتي",
+      "nextPageContext": "مؤمنا وللمؤمنين والمؤمنات",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 72,
@@ -2204,10 +2285,13 @@
           753
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "آمنا",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "الهدى",
+      "nextPageContext": "آمنا به فمن",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 73,
@@ -2224,10 +2308,13 @@
           751
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "إلى",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "اتخذ",
+      "nextPageContext": "إلى ربه سبيلا",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     },
     {
       "surah": 75,
@@ -2244,10 +2331,13 @@
           755
         ]
       ],
-      "status": "geometry-unverified",
-      "nextPageWord": null,
+      "status": "page-boundary-context-reviewed",
+      "nextPageWord": "يومئذ",
       "wordIndex": null,
-      "timing": null
+      "timing": null,
+      "previousPageLastWord": "ربك",
+      "nextPageContext": "يومئذ المستقر",
+      "reviewSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668636324"
     }
   ]
 }
