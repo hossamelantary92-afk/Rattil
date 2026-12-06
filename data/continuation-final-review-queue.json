@@ -1,0 +1,126 @@
+{
+  "status": "deferred-until-final-review",
+  "scope": "Wadih Al-Yamani; verified Shamarli PDF",
+  "items": [
+    {
+      "surah": 33,
+      "ayah": 19,
+      "from": 351,
+      "to": 352,
+      "word": "فإذا",
+      "wordIndex": 3,
+      "startMs": 415240,
+      "confidence": 0.643,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 34,
+      "ayah": 22,
+      "from": 360,
+      "to": 361,
+      "word": "ولا",
+      "wordIndex": 14,
+      "startMs": 476960,
+      "confidence": 0.506,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 34,
+      "ayah": 33,
+      "from": 361,
+      "to": 362,
+      "word": "استكبروا",
+      "wordIndex": 5,
+      "startMs": 686000,
+      "confidence": 0.899,
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 34,
+      "ayah": 43,
+      "from": 362,
+      "to": 363,
+      "word": "عليهم",
+      "wordIndex": 3,
+      "startMs": 929480,
+      "confidence": 0.732,
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 35,
+      "ayah": 14,
+      "from": 365,
+      "to": 366,
+      "word": "مثل",
+      "wordIndex": 17,
+      "startMs": 405560,
+      "confidence": 0.694,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 35,
+      "ayah": 28,
+      "from": 366,
+      "to": 367,
+      "word": "إن",
+      "wordIndex": 14,
+      "startMs": 641080,
+      "confidence": 0.687,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 36,
+      "ayah": 15,
+      "from": 369,
+      "to": 370,
+      "word": "إلا",
+      "wordIndex": 14,
+      "startMs": 171320,
+      "confidence": 0.677,
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47666899935"
+    },
+    {
+      "surah": 36,
+      "ayah": 67,
+      "from": 372,
+      "to": 373,
+      "word": "مكانتهم",
+      "wordIndex": 5,
+      "startMs": 788560,
+      "confidence": 0.886,
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 38,
+      "ayah": 79,
+      "from": 384,
+      "to": 385,
+      "word": "إلى",
+      "wordIndex": 4,
+      "startMs": 964320,
+      "confidence": 0.97,
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 40,
+      "ayah": 67,
+      "from": 398,
+      "to": 399,
+      "word": "من",
+      "wordIndex": 24,
+      "startMs": 1348360,
+      "confidence": 0.891,
+      "reason": "pending-final-visual-review",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    }
+  ]
+}
