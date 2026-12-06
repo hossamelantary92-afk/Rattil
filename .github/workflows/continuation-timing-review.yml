@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/continuation-timing-review.yml'
+      - 'data/continuation-review.json'
 permissions:
   contents: read
 jobs:
