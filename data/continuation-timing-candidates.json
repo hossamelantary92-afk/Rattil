@@ -118,27 +118,29 @@
       "ayah": 35,
       "from": 353,
       "to": 354,
-      "wordIndex": 10,
-      "word": "والصابرين",
+      "wordIndex": 11,
+      "word": "والصابرات",
       "canonicalMatch": true,
       "canonicalWord": [
         [
-          10,
-          "وَٱلصَّٰبِرِينَ"
+          11,
+          "وَٱلصَّٰبِرَٰتِ"
         ]
       ],
       "recording": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3",
       "sha256": "325ca211f184cae534bcef5f167a46bddc64e8438c2e914089bd5cd68581badf",
       "hits": [
         [
-          10,
-          833000,
+          11,
           834800,
-          0.921
+          836600,
+          0.953
         ]
       ],
       "status": "timing-candidate",
-      "activation": "pending-geometry-and-playback-review"
+      "activation": "pending-geometry-and-playback-review",
+      "correctionSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47664598299",
+      "timingSource": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47664187391"
     },
     {
       "surah": 33,
