@@ -20,6 +20,14 @@ jobs:
         run: |
           mkdir -p public
           cp index.html sw.js manifest.json icon.svg shamarly-page-map.json final-review.html public/
+          cp rattil-highlight-combined.json rattil-continuations-experimental.json rattil-first-fragments.txt rattil-nine-fragments.txt public/
+          python3 - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('public/rattil-highlight-combined.json')
+          assert p.stat().st_size==251769
+          d=json.loads(p.read_text()); assert len(d['pages'])==514 and sum(map(len,d['pages'].values()))==6047
+          c=json.loads(pathlib.Path('public/rattil-continuations-experimental.json').read_text()); assert len(c['continuations'])==91 and c['sourceSha256']==d['sourceSha256']=='e917d15242a0cbc0e462c5885509e861d0c202691a7266f3d3992d714716d080'
+          PY
           touch public/.nojekyll
       - name: Retrieve and verify exact reference PDF
         run: |
