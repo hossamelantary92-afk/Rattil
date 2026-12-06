@@ -121,6 +121,110 @@
       "confidence": 0.891,
       "reason": "pending-final-visual-review",
       "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47667133611"
+    },
+    {
+      "surah": 41,
+      "ayah": 16,
+      "from": 401,
+      "to": 402,
+      "word": "ولعذاب",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 41,
+      "ayah": 47,
+      "from": 404,
+      "to": 405,
+      "word": "ما",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 43,
+      "ayah": 55,
+      "from": 414,
+      "to": 415,
+      "word": "انتقمنا",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 45,
+      "ayah": 5,
+      "from": 419,
+      "to": 420,
+      "word": "من",
+      "wordIndex": 9,
+      "startMs": 46000,
+      "confidence": 0.086,
+      "hits": [
+        [
+          9,
+          46000,
+          46400,
+          0.086
+        ],
+        [
+          9,
+          53880,
+          54280,
+          0.642
+        ]
+      ],
+      "reason": "hold-low-confidence",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 47,
+      "ayah": 18,
+      "from": 428,
+      "to": 429,
+      "word": "فأنى",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 49,
+      "ayah": 11,
+      "from": 435,
+      "to": 436,
+      "word": "من",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
+    },
+    {
+      "surah": 52,
+      "ayah": 37,
+      "from": 443,
+      "to": 444,
+      "word": "أم",
+      "wordIndex": null,
+      "startMs": null,
+      "confidence": null,
+      "hits": [],
+      "reason": "hold-context-recheck",
+      "reviewRun": "https://github.com/hossamelantary92-afk/Rattil/actions/runs/47668158636"
     }
   ]
 }
