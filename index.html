@@ -385,7 +385,16 @@ const modeSelect=document.createElement('select');for(const [v,t] of [['auto','Ø
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/061.mp3',key:'61:10',from:468,to:469,at:154.080,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/072.mp3',key:'72:13',from:488,to:489,at:164.960,pageOnly:true}),
  Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/073.mp3',key:'73:19',from:490,to:491,at:174.800,pageOnly:true})]);
- function rattilTimingRecord(pair,url){return rattilPageTimingRecords.find(q=>q.key===pair.join(':')&&q.url===url)||null}
+ // Explicit opt-in for seven unverified audio candidates; never enabled on normal visits.
+ const rattilAudioReviewRecords=Object.freeze([Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/033.mp3',key:'33:19',from:351,to:352,at:415.240,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/034.mp3',key:'34:22',from:360,to:361,at:476.960,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3',key:'35:14',from:365,to:366,at:405.560,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/035.mp3',key:'35:28',from:366,to:367,at:641.080,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/036.mp3',key:'36:15',from:369,to:370,at:171.320,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/041.mp3',key:'41:47',from:404,to:405,at:985.720,pageOnly:true}),
+ Object.freeze({url:'https://cdn.mp3quran.net/audio/wadee-yamani/r1/045.mp3',key:'45:5',from:419,to:420,at:46.000,pageOnly:true})]);
+ const rattilAudioReviewEnabled=new URLSearchParams(location.search).get('audio-review')==='1';
+ function rattilTimingRecord(pair,url){const match=q=>q.key===pair.join(':')&&q.url===url;return rattilPageTimingRecords.find(match)||(rattilAudioReviewEnabled?rattilAudioReviewRecords.find(match):null)||null}
  function rattilTimedPage(pair,url,time,endTime){const q=rattilTimingRecord(pair,url);if(!q||!Number.isFinite(time)||!Number.isFinite(endTime)||endTime<=q.at)return null;return time>=q.at?q.to:q.from}
  function rattilTimingGeometryOK(record,pair,id){return !!(record&&shamarlyPages&&record.to===record.from+1&&shamarlyPages[id-1]===record.to&&shamarlyPages[id-2]===record.from&&(record.pageOnly===true||rattilAyahStartPage(pair)===record.from))}
  function followAyah(pair){if(!follow.checked||!rattilVerifiedPdf||!rattilPdf||!shamarlyPages)return;const record=rattilTimingRecord(pair,ayahAudio.getAttribute('src'));const id=ayahId(...pair);const target=rattilTimingGeometryOK(record,pair,id)?record.from:rattilAyahStartPage(pair);if(target&&target!==Number(p.value)){p.value=target;draw()}}
