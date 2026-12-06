@@ -1,0 +1,69 @@
+name: Shamarli continuation word review
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/continuation-word-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Arabic OCR
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr-ara python3-pil
+      - name: Extract review candidates from verified page images
+        env:
+          PAGE_BASE: https://hossamelantary92-afk.github.io/Rattil/mushaf-pages/
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, urllib.request, os, subprocess, re, unicodedata, io
+          from PIL import Image
+          from pathlib import Path
+          def get(url):
+              with urllib.request.urlopen(url,timeout=45) as r: return r.read()
+          inventory=json.load(open('data/continuation-review.json'))
+          base=os.environ['PAGE_BASE']
+          manifest=json.loads(get(base+'manifest.json'))
+          assert manifest['source']==inventory['sourceSha256'] and len(manifest['pages'])==523
+          quran=json.loads(get('https://api.alquran.cloud/v1/quran/quran-uthmani'))['data']['surahs']
+          def norm(s):
+              s=unicodedata.normalize('NFKC',s)
+              s=re.sub('[إأآٱ]','ا',s)
+              return ''.join(c for c in s if unicodedata.category(c).startswith('L') and c!='ـ')
+          out=Path('review-output')
+          out.mkdir(exist_ok=True)
+          rows=[inventory['approvedPilot']]+[r for r in inventory['candidates'] if r['surah'] in (32,33)]
+          report=[]
+          for r in rows:
+              p=r['to']
+              meta=manifest['pages'][p-1]
+              assert meta['page']==p
+              raw=get(base+f'{p:03d}.webp')
+              assert hashlib.sha256(raw).hexdigest()==meta['sha256']
+              img=Image.open(io.BytesIO(raw)).convert('RGB')
+              assert img.size==(meta['width'],meta['height'])
+              img.save(out/f'{p:03d}.png')
+              # Broad top crop includes opening lines; never assume the first OCR token is verse text.
+              crop=img.crop((0,0,img.width,int(img.height*.36)))
+              crop.save(out/f'{p:03d}-top.png')
+              ocr=subprocess.check_output(['tesseract',str(out/f'{p:03d}-top.png'),'stdout','-l','ara','--psm','6'],stderr=subprocess.DEVNULL).decode()
+              words=quran[r['surah']-1]['ayahs'][r['ayah']-1]['text'].split()
+              tokens=[norm(w) for w in ocr.split() if norm(w)]
+              matches=[]
+              for i in range(len(words)-2):
+                  seq=[norm(w) for w in words[i:i+3]]
+                  if all(seq) and any(tokens[j:j+3]==seq for j in range(len(tokens)-2)):
+                      matches.append({'wordIndex':i+1,'words':words[i:i+3]})
+              report.append({'surah':r['surah'],'ayah':r['ayah'],'from':r['from'],'to':p,'ocr':ocr,'verseWords':words,'threeWordMatches':matches,'status':'manual-review-required'})
+              print(json.dumps(report[-1],ensure_ascii=False))
+          (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: continuation-word-review
+          path: review-output/
+          retention-days: 7
