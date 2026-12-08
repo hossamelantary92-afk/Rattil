@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/mushaf-pages/:path*",
+      "destination": "https://hossamelantary92-afk.github.io/Rattil/mushaf-pages/:path*"
+    },
+    {
+      "source": "/pdfjs/:path*",
+      "destination": "https://hossamelantary92-afk.github.io/Rattil/pdfjs/:path*"
+    },
+    {
+      "source": "/shamarly-ayah-coordinates.json",
+      "destination": "https://hossamelantary92-afk.github.io/Rattil/shamarly-ayah-coordinates.json"
+    },
+    {
+      "source": "/shamarli.pdf",
+      "destination": "https://hossamelantary92-afk.github.io/Rattil/shamarli.pdf"
+    }
+  ]
+}
